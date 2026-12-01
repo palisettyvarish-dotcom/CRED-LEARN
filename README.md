@@ -1,6 +1,6 @@
-# 🛡️ TruthGuard AI – Intelligent Fake News Detection Browser Agent
+# 🛡️ CRED LEARN AI – Intelligent Fact-Verification & Learning Browser Agent
 
-**TruthGuard AI** is a complete, production-ready AI-powered Chrome browser extension and backend fact-checking companion designed to help users identify fake news, manipulated headlines, misleading claims, and unreliable online articles while browsing the web.
+**CRED LEARN AI** is a complete, production-ready AI-powered Chrome browser extension and backend fact-verification companion designed to help students and readers verify factual claims, detect manipulated headlines, and explore evidence-grounded explanations while browsing the web.
 
 ---
 
@@ -47,7 +47,7 @@ truthguard-ai/
 ### 1. Automatic Webpage Analysis & Selection Checking
 - Detects when the user visits a news article using OpenGraph tags (`og:type=article`), Schema.org JSON-LD (`NewsArticle`, `BlogPosting`), `<article>` elements, and text density heuristics.
 - Extracts article title, author byline, publication date, cleaned body content, and canonical source URL.
-- Allows users to highlight any text on a page, right-click, and select **"Analyze selection with TruthGuard AI"** to open the side panel and verify that specific passage.
+- Allows users to highlight any text on a page, right-click, and select **"Analyze selection with CRED LEARN AI"** to open the side panel and verify that specific passage.
 - Provides a **Verify Text** drawer for arbitrary custom claim queries.
 
 ### 2. Evidence-Based Fact Checking (No Single Deceptive Truth Score)
@@ -83,9 +83,9 @@ truthguard-ai/
 - **Advisory Warning Banners:** Friendly, non-blocking notification that highlights exact claims requiring caution without ever blocking access or interfering with browsing.
 - **Analysis History:** Saves past verifications locally in `chrome.storage.local`.
 
-### 7. Dual Engine Architecture (Gemini Live + Demonstration Engine)
-- **Live Mode:** Powered by Google Gemini (`gemini-2.5-flash`) when `GEMINI_API_KEY` is provided.
-- **Demonstration & Heuristic Mode:** Built-in verified datasets and heuristic fact-checking engine ensuring 100% functionality even when offline or without an API key, clearly labeled as required.
+### 7. Dual Engine Architecture (DeBERTa NLI + Tavily + Gemini Live)
+- **Verification Engine:** Grounded in `cross-encoder/nli-deberta-v3-base`, Tavily live web search, and Wikipedia encyclopedic retrieval.
+- **Educational AI Layer:** Powered by Google Gemini (`gemini-3.5-flash-lite`) when `GEMINI_API_KEY` is provided, offering **Explain**, **Simplify Topic**, **Generate Quiz**, and **Ask CredLearn** follow-up Q&A.
 
 ---
 
@@ -126,8 +126,8 @@ export GEMINI_API_KEY="your-gemini-api-key"
    ```
    /Users/pvarish/.gemini/antigravity/scratch/truthguard-ai/extension/dist
    ```
-6. The **TruthGuard AI** extension icon (shield symbol) will appear in your Chrome toolbar.
-7. Click the extension icon (or click the Side Panel icon in Chrome) to open the TruthGuard AI panel!
+6. The **CRED LEARN AI** extension icon will appear in your Chrome toolbar.
+7. Click the extension icon (or click the Side Panel icon in Chrome) to open the CRED LEARN AI panel!
 
 ---
 
@@ -145,12 +145,12 @@ Open the sample test pages in Chrome via `File -> Open File...`:
 - `file:///Users/pvarish/.gemini/antigravity/scratch/truthguard-ai/sample_pages/medical_misinformation_article.html`
 - `file:///Users/pvarish/.gemini/antigravity/scratch/truthguard-ai/sample_pages/verified_space_discovery.html`
 
-Click **"Analyze Active Page"** in the TruthGuard side panel to see automatic extraction and analysis in action!
+Click **"Analyze Active Page"** in the CRED LEARN AI side panel to see automatic extraction and analysis in action!
 
 #### Option C: Context Menu Text Selection
 1. Highlight any sentence on any news article.
-2. Right-click and choose **"Analyze selection with TruthGuard AI"**.
-3. TruthGuard AI will open and verify that exact claim against independent sources.
+2. Right-click and choose **"Analyze selection with CRED LEARN AI"**.
+3. CRED LEARN AI will open and verify that exact claim against independent sources.
 
 ---
 
@@ -158,5 +158,5 @@ Click **"Analyze Active Page"** in the TruthGuard side panel to see automatic ex
 
 - **Untrusted Input Protection:** Webpage content is treated strictly as untrusted data, never as executable instructions.
 - **No Browsing History Snooping:** Only the currently requested article is analyzed; no passive tracking or telemetry is stored.
-- **Zero Page Interference:** TruthGuard AI never blocks websites, never injects ads, and never modifies external page content.
+- **Zero Page Interference:** CRED LEARN AI never blocks websites, never injects ads, and never modifies external page content.
 - **Authentic Citations:** Citations and quotations are strictly verified from primary and reputable registries without fabrication.
