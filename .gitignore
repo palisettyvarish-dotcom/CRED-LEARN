@@ -1,0 +1,23 @@
+# Environment variables (NEVER commit API keys)
+.env
+backend/.env
+*.env.local
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.pkl
+*.log
+
+# Datasets & large artifacts
+backend/data_pipeline/raw/
+backend/data_pipeline/processed/
+backend/knowledge_base/*.pkl
+backend/knowledge_base/*.npy
+
+# Node / Extension build
+extension/node_modules/
+extension/dist/
+.DS_Store

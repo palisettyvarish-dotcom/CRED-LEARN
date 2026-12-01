@@ -1,0 +1,47 @@
+{
+  "manifest_version": 3,
+  "name": "CRED LEARN AI",
+  "version": "1.2.0",
+  "description": "Learn Smarter. Trust Deeper. Intelligent companion that analyzes reading materials, verifies factual claims against independent evidence, and checks sources.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "CRED LEARN AI – Learn Smarter. Trust Deeper.",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "permissions": [
+    "sidePanel",
+    "storage",
+    "activeTab",
+    "contextMenus",
+    "scripting"
+  ],
+  "host_permissions": [
+    "http://localhost:8000/*",
+    "http://127.0.0.1:8000/*",
+    "http://localhost:8001/*",
+    "http://127.0.0.1:8001/*",
+    "https://*/*",
+    "http://*/*"
+  ]
+}

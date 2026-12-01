@@ -1,0 +1,37 @@
+[
+  {
+    "claim": "Rare Himalayan berry completely reverses Type 2 diabetes in 7 days without insulin.",
+    "evidence": "American Diabetes Association consensus states there is currently no cure or dietary supplement proven to reverse diabetes overnight or in days.",
+    "label": "CONTRADICTS"
+  },
+  {
+    "claim": "NASA's James Webb Space Telescope detected atmospheric water vapor in exoplanet WASP-96b.",
+    "evidence": "Nature Astronomy peer-reviewed spectroscopic measurements from NIRISS confirm prominent absorption bands consistent with atmospheric H2O.",
+    "label": "SUPPORTS"
+  },
+  {
+    "claim": "Inflation dropped to absolute 0% overnight and cost of living crisis is completely over.",
+    "evidence": "BLS Consumer Price Index was flat (0.0%) month-over-month, but the 12-month annual inflation rate remained at 3.3%.",
+    "label": "NEEDS_CONTEXT"
+  },
+  {
+    "claim": "Enormous 50-mile underground government bunker discovered beneath airport terminal.",
+    "evidence": "Municipal blueprints and airport authorities verify underground levels only contain standard baggage conveyors and utility piping.",
+    "label": "CONTRADICTS"
+  },
+  {
+    "claim": "Local community center is hosting a charity book swap this Saturday.",
+    "evidence": "No municipal records or press mentions confirm or refute this event at this time.",
+    "label": "UNVERIFIED"
+  },
+  {
+    "claim": "Drinking alkaline water alters your blood pH and cures viral infections.",
+    "evidence": "The human body tightly regulates blood pH between 7.35 and 7.45 through lungs and kidneys; dietary water cannot alter blood pH.",
+    "label": "CONTRADICTS"
+  },
+  {
+    "claim": "Global renewable energy capacity additions increased by nearly 50% in 2023.",
+    "evidence": "International Energy Agency (IEA) Renewables 2023 report confirmed global annual renewable capacity additions increased by almost 50% to nearly 510 gigawatts.",
+    "label": "SUPPORTS"
+  }
+]

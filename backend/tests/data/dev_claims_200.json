@@ -1,0 +1,2762 @@
+[
+  {
+    "id": "dev_001",
+    "domain": "science_tech",
+    "category": "correct",
+    "claim": "Water boils at 100 degrees Celsius at standard atmospheric pressure.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "At standard atmospheric pressure (1 atm), pure water boils at 100 degrees Celsius.",
+        "source_name": "Science Encyclopedia",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_002",
+    "domain": "science_tech",
+    "category": "correct",
+    "claim": "DNA has a double helix structure.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "James Watson and Francis Crick described DNA as a double-stranded helix molecule.",
+        "source_name": "Science Encyclopedia",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_003",
+    "domain": "science_tech",
+    "category": "correct",
+    "claim": "Sound travels faster in water than in air.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "The speed of sound in water is roughly 1,480 m/s, compared to about 343 m/s in air.",
+        "source_name": "Science Encyclopedia",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_004",
+    "domain": "science_tech",
+    "category": "correct",
+    "claim": "Photosynthesis converts light energy into chemical energy.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Plants use photosynthesis to convert sunlight, water, and carbon dioxide into glucose and oxygen.",
+        "source_name": "Science Encyclopedia",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_005",
+    "domain": "science_tech",
+    "category": "correct",
+    "claim": "Diamonds are composed of carbon atoms.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Diamond is a solid allotrope of pure carbon arranged in a crystal lattice.",
+        "source_name": "Science Encyclopedia",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_006",
+    "domain": "science_tech",
+    "category": "correct",
+    "claim": "The human heart has four chambers.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "The human heart consists of four chambers: two upper atria and two lower ventricles.",
+        "source_name": "Science Encyclopedia",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_007",
+    "domain": "science_tech",
+    "category": "correct",
+    "claim": "Electrons carry a negative electric charge.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "An electron is a subatomic particle with a negative elementary electric charge.",
+        "source_name": "Science Encyclopedia",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_008",
+    "domain": "science_tech",
+    "category": "correct",
+    "claim": "Penicillin was discovered by Alexander Fleming in 1928.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Scottish scientist Alexander Fleming discovered penicillin in 1928.",
+        "source_name": "Science Encyclopedia",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_009",
+    "domain": "science_tech",
+    "category": "correct",
+    "claim": "Nitrogen is the most abundant gas in Earth's atmosphere.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Earth's atmosphere is composed of about 78% nitrogen and 21% oxygen.",
+        "source_name": "Science Encyclopedia",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_010",
+    "domain": "science_tech",
+    "category": "correct",
+    "claim": "Helium is lighter than air.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Helium is a noble gas with a much lower density than air, causing balloons to float.",
+        "source_name": "Science Encyclopedia",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_011",
+    "domain": "science_tech",
+    "category": "incorrect",
+    "claim": "The Sun revolves around the Earth.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "The Earth and other planets of the Solar System orbit around the Sun.",
+        "source_name": "Science Encyclopedia",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_012",
+    "domain": "science_tech",
+    "category": "incorrect",
+    "claim": "Humans have three lungs.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "The human respiratory system has two lungs, a left lung and a right lung.",
+        "source_name": "Science Encyclopedia",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_013",
+    "domain": "science_tech",
+    "category": "incorrect",
+    "claim": "Sound can travel through a vacuum.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Sound requires a medium such as air, water, or solid matter and cannot propagate through a vacuum.",
+        "source_name": "Science Encyclopedia",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_014",
+    "domain": "science_tech",
+    "category": "incorrect",
+    "claim": "Gold has the chemical symbol Ag.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "The chemical symbol for gold is Au, whereas Ag is the symbol for silver.",
+        "source_name": "Science Encyclopedia",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_015",
+    "domain": "science_tech",
+    "category": "incorrect",
+    "claim": "Whales are cold-blooded fish.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Whales are warm-blooded marine mammals, not fish.",
+        "source_name": "Science Encyclopedia",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_016",
+    "domain": "science_tech",
+    "category": "incorrect",
+    "claim": "The boiling point of water is 50 degrees Celsius at sea level.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "At sea level standard pressure, pure water boils at 100 degrees Celsius.",
+        "source_name": "Science Encyclopedia",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_017",
+    "domain": "science_tech",
+    "category": "incorrect",
+    "claim": "Antibiotics are effective against viral infections like the common cold.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Antibiotics treat bacterial infections and are ineffective against viruses.",
+        "source_name": "Science Encyclopedia",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_018",
+    "domain": "science_tech",
+    "category": "incorrect",
+    "claim": "Oxygen is the rarest gas in Earth's atmosphere.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Oxygen is the second most abundant gas in Earth's atmosphere at roughly 21%.",
+        "source_name": "Science Encyclopedia",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_019",
+    "domain": "science_tech",
+    "category": "incorrect",
+    "claim": "Light travels slower than sound in air.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Light travels at nearly 300,000 km/s, vastly faster than sound at 343 m/s.",
+        "source_name": "Science Encyclopedia",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_020",
+    "domain": "science_tech",
+    "category": "incorrect",
+    "claim": "Iron is a liquid at room temperature.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Iron is a solid metal at standard room temperature, melting at 1,538 degrees Celsius.",
+        "source_name": "Science Encyclopedia",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_021",
+    "domain": "history",
+    "category": "correct_date_event",
+    "claim": "World War II ended in 1945.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "World War II concluded in September 1945 with the formal surrender of Japan.",
+        "source_name": "Historical Archive",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_022",
+    "domain": "history",
+    "category": "correct_date_event",
+    "claim": "The Berlin Wall fell in 1989.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "On 9 November 1989, the Berlin Wall was opened and began to be dismantled.",
+        "source_name": "Historical Archive",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_023",
+    "domain": "history",
+    "category": "correct_date_event",
+    "claim": "India gained independence in 1947.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "India became an independent nation on 15 August 1947.",
+        "source_name": "Historical Archive",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_024",
+    "domain": "history",
+    "category": "correct_date_event",
+    "claim": "The Titanic sank in 1912.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "RMS Titanic sank in the North Atlantic Ocean on 15 April 1912.",
+        "source_name": "Historical Archive",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_025",
+    "domain": "history",
+    "category": "correct_date_event",
+    "claim": "The United Nations was founded in 1945.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "The United Nations was established in October 1945 after World War II.",
+        "source_name": "Historical Archive",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_026",
+    "domain": "history",
+    "category": "correct_date_event",
+    "claim": "Apollo 11 landed humans on the Moon in 1969.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "NASA's Apollo 11 mission landed Neil Armstrong and Buzz Aldrin on the Moon in July 1969.",
+        "source_name": "Historical Archive",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_027",
+    "domain": "history",
+    "category": "correct_date_event",
+    "claim": "The French Revolution began in 1789.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "The French Revolution started in 1789 with the storming of the Bastille.",
+        "source_name": "Historical Archive",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_028",
+    "domain": "history",
+    "category": "correct_date_event",
+    "claim": "Nelson Mandela was elected President of South Africa in 1994.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Nelson Mandela became South Africa's first Black president following the 1994 election.",
+        "source_name": "Historical Archive",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_029",
+    "domain": "history",
+    "category": "correct_date_event",
+    "claim": "The Magna Carta was sealed in 1215.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "King John of England sealed the Magna Carta at Runnymede in June 1215.",
+        "source_name": "Historical Archive",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_030",
+    "domain": "history",
+    "category": "correct_date_event",
+    "claim": "The printing press was invented by Johannes Gutenberg.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Johannes Gutenberg introduced the movable-type printing press in Europe around 1440.",
+        "source_name": "Historical Archive",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_031",
+    "domain": "history",
+    "category": "incorrect_date",
+    "claim": "World War I began in 1939.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "World War I started in July 1914 and ended in November 1918.",
+        "source_name": "Historical Archive",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_032",
+    "domain": "history",
+    "category": "incorrect_date",
+    "claim": "The Berlin Wall fell in 1975.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "The Berlin Wall fell in November 1989.",
+        "source_name": "Historical Archive",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_033",
+    "domain": "history",
+    "category": "incorrect_date",
+    "claim": "India gained independence in 1955.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "India gained independence from British rule on 15 August 1947.",
+        "source_name": "Historical Archive",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_034",
+    "domain": "history",
+    "category": "incorrect_date",
+    "claim": "The Titanic sank in 1925.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "RMS Titanic struck an iceberg and sank in April 1912.",
+        "source_name": "Historical Archive",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_035",
+    "domain": "history",
+    "category": "incorrect_date",
+    "claim": "Apollo 11 landed on the Moon in 1959.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "The Apollo 11 Moon landing took place on 20 July 1969.",
+        "source_name": "Historical Archive",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_036",
+    "domain": "history",
+    "category": "incorrect_date",
+    "claim": "Christopher Columbus reached the Americas in 1776.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Christopher Columbus made landfall in the Americas in October 1492.",
+        "source_name": "Historical Archive",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_037",
+    "domain": "history",
+    "category": "incorrect_date",
+    "claim": "The United Nations was founded in 1920.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "The United Nations was founded in 1945, succeeding the League of Nations.",
+        "source_name": "Historical Archive",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_038",
+    "domain": "history",
+    "category": "incorrect_date",
+    "claim": "World War II ended in 1941.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "World War II lasted from 1939 until 1945.",
+        "source_name": "Historical Archive",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_039",
+    "domain": "history",
+    "category": "incorrect_date",
+    "claim": "The French Revolution began in 1848.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "The French Revolution began in 1789.",
+        "source_name": "Historical Archive",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_040",
+    "domain": "history",
+    "category": "incorrect_date",
+    "claim": "Julius Caesar was the first President of the United States.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "George Washington was the first President of the United States; Julius Caesar was a Roman dictator.",
+        "source_name": "Historical Archive",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_041",
+    "domain": "geography",
+    "category": "correct",
+    "claim": "Tokyo is the capital of Japan.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Tokyo has served as the capital city of Japan since 1868.",
+        "source_name": "World Atlas",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_042",
+    "domain": "geography",
+    "category": "correct",
+    "claim": "The Nile is located in Africa.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "The Nile is a major north-flowing river in northeastern Africa.",
+        "source_name": "World Atlas",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_043",
+    "domain": "geography",
+    "category": "correct",
+    "claim": "Mount Everest is the highest mountain above sea level.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Mount Everest is Earth's highest mountain above sea level, with an elevation of 8,848.86 meters.",
+        "source_name": "World Atlas",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_044",
+    "domain": "geography",
+    "category": "correct",
+    "claim": "Australia is both a country and a continent.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Australia is a sovereign country comprising the mainland of the Australian continent.",
+        "source_name": "World Atlas",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_045",
+    "domain": "geography",
+    "category": "correct",
+    "claim": "The Pacific Ocean is the largest ocean on Earth.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "The Pacific Ocean is the largest and deepest of Earth's oceanic divisions.",
+        "source_name": "World Atlas",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_046",
+    "domain": "geography",
+    "category": "correct",
+    "claim": "Paris is the capital of France.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Paris is the capital and largest city of France.",
+        "source_name": "World Atlas",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_047",
+    "domain": "geography",
+    "category": "correct",
+    "claim": "Brazil is located in South America.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Brazil is the largest country in South America.",
+        "source_name": "World Atlas",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_048",
+    "domain": "geography",
+    "category": "correct",
+    "claim": "The Sahara is a desert in northern Africa.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "The Sahara is a desert spanning much of North Africa.",
+        "source_name": "World Atlas",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_049",
+    "domain": "geography",
+    "category": "correct",
+    "claim": "Canada shares a land border with the United States.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Canada and the United States share the longest international land border in the world.",
+        "source_name": "World Atlas",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_050",
+    "domain": "geography",
+    "category": "correct",
+    "claim": "Ottawa is the capital of Canada.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Ottawa is the capital city of Canada, located in Ontario.",
+        "source_name": "World Atlas",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_051",
+    "domain": "geography",
+    "category": "incorrect",
+    "claim": "Sydney is the capital of Australia.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Canberra is the capital city of Australia, not Sydney.",
+        "source_name": "World Atlas",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_052",
+    "domain": "geography",
+    "category": "incorrect",
+    "claim": "Mumbai is the capital of India.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "New Delhi is the capital of India.",
+        "source_name": "World Atlas",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_053",
+    "domain": "geography",
+    "category": "incorrect",
+    "claim": "The Amazon River is located in Europe.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "The Amazon River flows through South America, primarily in Brazil and Peru.",
+        "source_name": "World Atlas",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_054",
+    "domain": "geography",
+    "category": "incorrect",
+    "claim": "Cairo is the capital of Japan.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Tokyo is the capital of Japan; Cairo is the capital of Egypt.",
+        "source_name": "World Atlas",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_055",
+    "domain": "geography",
+    "category": "incorrect",
+    "claim": "Africa is smaller than Europe in land area.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Africa is the second-largest continent, roughly three times larger than Europe.",
+        "source_name": "World Atlas",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_056",
+    "domain": "geography",
+    "category": "incorrect",
+    "claim": "Toronto is the capital of Canada.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Ottawa is the capital of Canada.",
+        "source_name": "World Atlas",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_057",
+    "domain": "geography",
+    "category": "incorrect",
+    "claim": "Rio de Janeiro is the capital of Brazil.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Brasilia is the federal capital of Brazil.",
+        "source_name": "World Atlas",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_058",
+    "domain": "geography",
+    "category": "incorrect",
+    "claim": "The Atlantic Ocean is the largest ocean on Earth.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "The Pacific Ocean is the largest ocean on Earth, larger than the Atlantic.",
+        "source_name": "World Atlas",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_059",
+    "domain": "geography",
+    "category": "incorrect",
+    "claim": "Mysuru is the capital of Karnataka.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Bengaluru is the capital of Karnataka.",
+        "source_name": "World Atlas",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_060",
+    "domain": "geography",
+    "category": "incorrect",
+    "claim": "Antarctica is located at the North Pole.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Antarctica is Earth's southernmost continent surrounding the South Pole.",
+        "source_name": "World Atlas",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_061",
+    "domain": "sports",
+    "category": "sports_record",
+    "claim": "Virat Kohli scored 2000 Test runs.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Virat Kohli has scored 9,230 runs in Test cricket.",
+        "source_name": "Sports Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_062",
+    "domain": "sports",
+    "category": "sports_record",
+    "claim": "Sachin Tendulkar scored 10000 ODI runs.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Sachin Tendulkar scored 18,426 runs in ODI cricket.",
+        "source_name": "Sports Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_063",
+    "domain": "sports",
+    "category": "sports_record",
+    "claim": "Lionel Messi won 5 Ballon d'Or awards.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Lionel Messi has won 8 Ballon d'Or awards in his career.",
+        "source_name": "Sports Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_064",
+    "domain": "sports",
+    "category": "sports_record",
+    "claim": "Usain Bolt holds the 100 meters world record.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Usain Bolt holds the men's 100 meters world record of 9.58 seconds.",
+        "source_name": "Sports Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_065",
+    "domain": "sports",
+    "category": "sports_record",
+    "claim": "India won the 2011 Cricket World Cup.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "India won the 2011 ICC Cricket World Cup by defeating Sri Lanka.",
+        "source_name": "Sports Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_066",
+    "domain": "sports",
+    "category": "sports_record",
+    "claim": "Michael Phelps won 20 Olympic gold medals.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Michael Phelps won 23 Olympic gold medals during his swimming career.",
+        "source_name": "Sports Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_067",
+    "domain": "sports",
+    "category": "sports_record",
+    "claim": "Cristiano Ronaldo scored 500 career goals.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Cristiano Ronaldo has scored over 900 official career goals.",
+        "source_name": "Sports Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_068",
+    "domain": "sports",
+    "category": "sports_record",
+    "claim": "Novak Djokovic won 20 Grand Slam singles titles.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Novak Djokovic has won 24 Grand Slam men's singles titles.",
+        "source_name": "Sports Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_069",
+    "domain": "sports",
+    "category": "sports_record",
+    "claim": "Serena Williams won 23 Grand Slam singles titles.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Serena Williams won 23 Grand Slam women's singles titles.",
+        "source_name": "Sports Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_070",
+    "domain": "sports",
+    "category": "sports_record",
+    "claim": "Roger Federer won 8 Wimbledon singles titles.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Roger Federer won a record 8 Wimbledon men's singles titles.",
+        "source_name": "Sports Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_071",
+    "domain": "sports",
+    "category": "sports_record",
+    "claim": "Virat Kohli scored 25000 Test runs.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Virat Kohli finished his Test career with a total of 9,230 runs in Test cricket.",
+        "source_name": "Sports Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_072",
+    "domain": "sports",
+    "category": "sports_record",
+    "claim": "India won the 2019 Cricket World Cup.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "England won the 2019 Cricket World Cup final against New Zealand.",
+        "source_name": "Sports Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_073",
+    "domain": "sports",
+    "category": "sports_record",
+    "claim": "Lionel Messi never won a FIFA World Cup.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Lionel Messi captained Argentina to victory in the 2022 FIFA World Cup.",
+        "source_name": "Sports Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_074",
+    "domain": "sports",
+    "category": "sports_record",
+    "claim": "Usain Bolt's 100m world record is 12.5 seconds.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Usain Bolt's 100 meters world record is 9.58 seconds.",
+        "source_name": "Sports Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_075",
+    "domain": "sports",
+    "category": "sports_record",
+    "claim": "Michael Phelps won only 3 Olympic gold medals.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Michael Phelps won 23 Olympic gold medals.",
+        "source_name": "Sports Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_076",
+    "domain": "sports",
+    "category": "sports_record",
+    "claim": "Virat Kohli scored 2000 Test runs.",
+    "expected_verdict": "UNVERIFIED",
+    "evidence": [
+      {
+        "snippet": "Virat Kohli scored 13,906 runs in ODI cricket.",
+        "source_name": "Sports Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_077",
+    "domain": "sports",
+    "category": "sports_record",
+    "claim": "Virat Kohli scored exactly 2000 Test runs.",
+    "expected_verdict": "UNVERIFIED",
+    "evidence": [
+      {
+        "snippet": "Virat Kohli has scored 9,230 runs in Test cricket.",
+        "source_name": "Sports Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_078",
+    "domain": "sports",
+    "category": "sports_record",
+    "claim": "Argentina won the 2022 FIFA World Cup.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Argentina won the 2022 FIFA World Cup in Qatar.",
+        "source_name": "Sports Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_079",
+    "domain": "sports",
+    "category": "sports_record",
+    "claim": "Brazil has won 5 FIFA World Cup titles.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Brazil has won the FIFA World Cup five times.",
+        "source_name": "Sports Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_080",
+    "domain": "sports",
+    "category": "sports_record",
+    "claim": "Rafael Nadal won 14 French Open singles titles.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Rafael Nadal won the French Open men's singles title 14 times.",
+        "source_name": "Sports Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_081",
+    "domain": "politics_current",
+    "category": "general",
+    "claim": "The United States Constitution was signed in 1787.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "The U.S. Constitution was signed on September 17, 1787.",
+        "source_name": "Gov & Civic Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_082",
+    "domain": "politics_current",
+    "category": "general",
+    "claim": "The European Union uses the Euro as a shared currency among member states in the Eurozone.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "The Euro is the official currency of 20 member states of the European Union known as the Eurozone.",
+        "source_name": "Gov & Civic Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_083",
+    "domain": "politics_current",
+    "category": "general",
+    "claim": "The U.S. Senate has 100 members.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "The United States Senate consists of 100 senators, two from each of the 50 states.",
+        "source_name": "Gov & Civic Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_084",
+    "domain": "politics_current",
+    "category": "general",
+    "claim": "Switzerland has been a member of the European Union since 1995.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Switzerland is not a member state of the European Union.",
+        "source_name": "Gov & Civic Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_085",
+    "domain": "politics_current",
+    "category": "general",
+    "claim": "The United Nations headquarters is located in New York City.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "The headquarters of the United Nations is located in New York City.",
+        "source_name": "Gov & Civic Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_086",
+    "domain": "politics_current",
+    "category": "general",
+    "claim": "The United Kingdom left the European Union in 2020.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "The United Kingdom formally withdrew from the European Union on 31 January 2020.",
+        "source_name": "Gov & Civic Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_087",
+    "domain": "politics_current",
+    "category": "general",
+    "claim": "Japan is governed as a constitutional monarchy.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Japan is a unitary parliamentary constitutional monarchy.",
+        "source_name": "Gov & Civic Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_088",
+    "domain": "politics_current",
+    "category": "general",
+    "claim": "Canada has 50 provinces.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Canada is composed of 10 provinces and 3 territories.",
+        "source_name": "Gov & Civic Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_089",
+    "domain": "politics_current",
+    "category": "general",
+    "claim": "The U.S. President serves a 10-year single term.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "The President of the United States is elected to a four-year term.",
+        "source_name": "Gov & Civic Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_090",
+    "domain": "politics_current",
+    "category": "general",
+    "claim": "India is a federal parliamentary republic.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "India is a sovereign socialist secular democratic republic with a parliamentary system.",
+        "source_name": "Gov & Civic Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_091",
+    "domain": "politics_current",
+    "category": "general",
+    "claim": "The UK Prime Minister is directly elected on a separate national ballot.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "The UK Prime Minister is not directly elected on a separate ballot, but is typically the leader of the party commanding a majority in the House of Commons.",
+        "source_name": "Gov & Civic Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_092",
+    "domain": "politics_current",
+    "category": "general",
+    "claim": "Germany is a member of NATO.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Germany has been a member of NATO since 1955.",
+        "source_name": "Gov & Civic Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_093",
+    "domain": "politics_current",
+    "category": "general",
+    "claim": "The current population of Mars City is 500,000.",
+    "expected_verdict": "UNVERIFIED",
+    "evidence": [
+      {
+        "snippet": "Mars is a planet in the Solar System with no permanent human settlements.",
+        "source_name": "Gov & Civic Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_094",
+    "domain": "politics_current",
+    "category": "general",
+    "claim": "The G7 consists of seven major advanced economies.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "The Group of Seven (G7) is an intergovernmental forum of seven major industrialized democracies.",
+        "source_name": "Gov & Civic Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_095",
+    "domain": "politics_current",
+    "category": "general",
+    "claim": "North Korea is a democratic multiparty state.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "North Korea is a totalitarian one-party state ruled by the Workers' Party of Korea.",
+        "source_name": "Gov & Civic Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_096",
+    "domain": "politics_current",
+    "category": "general",
+    "claim": "ASEAN was founded in 1967.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "The Association of Southeast Asian Nations (ASEAN) was founded on 8 August 1967.",
+        "source_name": "Gov & Civic Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_097",
+    "domain": "mathematics",
+    "category": "math_formula",
+    "claim": "2 + 2 = 4.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": []
+  },
+  {
+    "id": "dev_098",
+    "domain": "mathematics",
+    "category": "math_formula",
+    "claim": "12 * 12 equals 144.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": []
+  },
+  {
+    "id": "dev_099",
+    "domain": "mathematics",
+    "category": "math_formula",
+    "claim": "The square root of 144 is 12.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": []
+  },
+  {
+    "id": "dev_100",
+    "domain": "mathematics",
+    "category": "math_formula",
+    "claim": "15% of 200 equals 30.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": []
+  },
+  {
+    "id": "dev_101",
+    "domain": "mathematics",
+    "category": "math_formula",
+    "claim": "100 - 37 = 63.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": []
+  },
+  {
+    "id": "dev_102",
+    "domain": "mathematics",
+    "category": "math_formula",
+    "claim": "7 * 8 = 56.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": []
+  },
+  {
+    "id": "dev_103",
+    "domain": "mathematics",
+    "category": "math_formula",
+    "claim": "2 + 2 = 5.",
+    "expected_verdict": "REFUTED",
+    "evidence": []
+  },
+  {
+    "id": "dev_104",
+    "domain": "mathematics",
+    "category": "math_formula",
+    "claim": "15% of 200 equals 45.",
+    "expected_verdict": "REFUTED",
+    "evidence": []
+  },
+  {
+    "id": "dev_105",
+    "domain": "mathematics",
+    "category": "math_formula",
+    "claim": "The square root of 81 is 7.",
+    "expected_verdict": "REFUTED",
+    "evidence": []
+  },
+  {
+    "id": "dev_106",
+    "domain": "mathematics",
+    "category": "math_formula",
+    "claim": "100 / 4 = 20.",
+    "expected_verdict": "REFUTED",
+    "evidence": []
+  },
+  {
+    "id": "dev_107",
+    "domain": "mathematics",
+    "category": "math_formula",
+    "claim": "A triangle's interior angles sum to 180 degrees in Euclidean geometry.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "In Euclidean geometry, the sum of the interior angles of any triangle is always 180 degrees.",
+        "source_name": "Math Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_108",
+    "domain": "mathematics",
+    "category": "math_formula",
+    "claim": "Pi is approximately 3.14.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "The mathematical constant pi is approximately 3.14159.",
+        "source_name": "Math Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_109",
+    "domain": "mathematics",
+    "category": "math_formula",
+    "claim": "A prime number has exactly two distinct positive divisors.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "A prime number is a natural number greater than 1 with exactly two distinct positive divisors: 1 and itself.",
+        "source_name": "Math Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_110",
+    "domain": "mathematics",
+    "category": "math_formula",
+    "claim": "Zero is an odd number.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Zero is an even number because it is divisible by 2 with no remainder.",
+        "source_name": "Math Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_111",
+    "domain": "mathematics",
+    "category": "math_formula",
+    "claim": "The Pythagorean theorem states that a^2 + b^2 = c^2 for a right triangle.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "In a right-angled triangle, the square of the hypotenuse equals the sum of the squares of the other two sides: a^2 + b^2 = c^2.",
+        "source_name": "Math Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_112",
+    "domain": "mathematics",
+    "category": "math_formula",
+    "claim": "A square has five sides.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "A square is a regular quadrilateral with four equal sides.",
+        "source_name": "Math Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_113",
+    "domain": "personalities",
+    "category": "biographical",
+    "claim": "Albert Einstein was born in 1879.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Albert Einstein (14 March 1879 \u2013 18 April 1955) was a German-born theoretical physicist.",
+        "source_name": "Biographical Dictionary",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_114",
+    "domain": "personalities",
+    "category": "biographical",
+    "claim": "Albert Einstein died in 1955.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Albert Einstein (14 March 1879 \u2013 18 April 1955) was a German-born theoretical physicist.",
+        "source_name": "Biographical Dictionary",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_115",
+    "domain": "personalities",
+    "category": "biographical",
+    "claim": "Marie Curie won two Nobel Prizes.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Marie Curie was the first person to win two Nobel Prizes, in Physics and Chemistry.",
+        "source_name": "Biographical Dictionary",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_116",
+    "domain": "personalities",
+    "category": "biographical",
+    "claim": "Isaac Newton formulated the laws of motion.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Sir Isaac Newton formulated the three laws of motion and universal gravitation.",
+        "source_name": "Biographical Dictionary",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_117",
+    "domain": "personalities",
+    "category": "biographical",
+    "claim": "William Shakespeare was born in 1564.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "William Shakespeare (1564\u20131616) was an English playwright and poet.",
+        "source_name": "Biographical Dictionary",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_118",
+    "domain": "personalities",
+    "category": "biographical",
+    "claim": "Ada Lovelace is recognized as an early pioneer of computer programming.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Ada Lovelace wrote the first algorithm intended for Charles Babbage's Analytical Engine.",
+        "source_name": "Biographical Dictionary",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_119",
+    "domain": "personalities",
+    "category": "biographical",
+    "claim": "Nikola Tesla was born in 1920.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Nikola Tesla (1856\u20131943) was an inventor and electrical engineer.",
+        "source_name": "Biographical Dictionary",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_120",
+    "domain": "personalities",
+    "category": "biographical",
+    "claim": "Marie Curie won her Nobel Prizes in Literature.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Marie Curie won Nobel Prizes in Physics (1903) and Chemistry (1911).",
+        "source_name": "Biographical Dictionary",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_121",
+    "domain": "personalities",
+    "category": "biographical",
+    "claim": "Martin Luther King Jr. delivered the 'I Have a Dream' speech in 1963.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Martin Luther King Jr. delivered his 'I Have a Dream' speech on August 28, 1963.",
+        "source_name": "Biographical Dictionary",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_122",
+    "domain": "personalities",
+    "category": "biographical",
+    "claim": "Leonardo da Vinci painted the Mona Lisa.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "The Mona Lisa is a portrait painting by Italian Renaissance artist Leonardo da Vinci.",
+        "source_name": "Biographical Dictionary",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_123",
+    "domain": "personalities",
+    "category": "biographical",
+    "claim": "Galileo Galilei was born in 1800.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Galileo Galilei (1564\u20131642) was an Italian astronomer and physicist.",
+        "source_name": "Biographical Dictionary",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_124",
+    "domain": "personalities",
+    "category": "biographical",
+    "claim": "Charles Darwin authored 'On the Origin of Species'.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Charles Darwin published 'On the Origin of Species' in 1859.",
+        "source_name": "Biographical Dictionary",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_125",
+    "domain": "personalities",
+    "category": "biographical",
+    "claim": "Abraham Lincoln was the 16th President of the United States.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Abraham Lincoln served as the 16th president of the United States from 1861 to 1865.",
+        "source_name": "Biographical Dictionary",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_126",
+    "domain": "personalities",
+    "category": "biographical",
+    "claim": "Mozart was born in 1956.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Wolfgang Amadeus Mozart (1756\u20131791) was a Classical-era composer.",
+        "source_name": "Biographical Dictionary",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_127",
+    "domain": "personalities",
+    "category": "biographical",
+    "claim": "Stephen Hawking authored 'A Brief History of Time'.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Theoretical physicist Stephen Hawking wrote 'A Brief History of Time' in 1988.",
+        "source_name": "Biographical Dictionary",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_128",
+    "domain": "personalities",
+    "category": "biographical",
+    "claim": "Cleopatra lived during the 20th century.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Cleopatra VII (69\u201330 BC) was the last active ruler of Ptolemaic Egypt.",
+        "source_name": "Biographical Dictionary",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_129",
+    "domain": "health_medicine",
+    "category": "health",
+    "claim": "Vaccines help train the immune system to recognize pathogens.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Vaccines stimulate the body's immune system to recognize and fight specific pathogens.",
+        "source_name": "Medical Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_130",
+    "domain": "health_medicine",
+    "category": "health",
+    "claim": "Vitamin C deficiency can cause scurvy.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Scurvy is a disease resulting from a severe deficiency of vitamin C.",
+        "source_name": "Medical Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_131",
+    "domain": "health_medicine",
+    "category": "health",
+    "claim": "Insulin regulates blood glucose levels.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Insulin is a hormone produced by the pancreas that regulates blood glucose levels.",
+        "source_name": "Medical Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_132",
+    "domain": "health_medicine",
+    "category": "health",
+    "claim": "Smoking tobacco increases the risk of lung cancer.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Tobacco smoking is the leading cause of lung cancer worldwide.",
+        "source_name": "Medical Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_133",
+    "domain": "health_medicine",
+    "category": "health",
+    "claim": "Drinking bleach cures viral infections.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Drinking bleach is toxic and dangerous and does not cure any viral infection.",
+        "source_name": "Medical Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_134",
+    "domain": "health_medicine",
+    "category": "health",
+    "claim": "Type 1 diabetes is cured overnight by eating berries.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "There is no cure or dietary supplement proven to cure Type 1 diabetes overnight.",
+        "source_name": "Medical Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_135",
+    "domain": "health_medicine",
+    "category": "health",
+    "claim": "Handwashing with soap reduces the spread of infectious diseases.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Washing hands with soap and water significantly reduces transmission of infectious pathogens.",
+        "source_name": "Medical Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_136",
+    "domain": "health_medicine",
+    "category": "health",
+    "claim": "Human red blood cells transport oxygen using hemoglobin.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Red blood cells contain hemoglobin, a protein that binds and transports oxygen.",
+        "source_name": "Medical Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_137",
+    "domain": "health_medicine",
+    "category": "health",
+    "claim": "Measles is caused by a bacterium.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Measles is a highly contagious viral disease caused by the measles virus.",
+        "source_name": "Medical Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_138",
+    "domain": "health_medicine",
+    "category": "health",
+    "claim": "The normal human body temperature is approximately 37 degrees Celsius.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Average normal human body temperature is generally accepted as 37 degrees Celsius (98.6 F).",
+        "source_name": "Medical Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_139",
+    "domain": "health_medicine",
+    "category": "health",
+    "claim": "Malaria is transmitted primarily by mosquitoes.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Malaria is caused by Plasmodium parasites transmitted through the bites of infected Anopheles mosquitoes.",
+        "source_name": "Medical Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_140",
+    "domain": "health_medicine",
+    "category": "health",
+    "claim": "Humans can survive without water for six months.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Humans typically cannot survive more than a few days without water.",
+        "source_name": "Medical Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_141",
+    "domain": "health_medicine",
+    "category": "health",
+    "claim": "Penicillin is an antibiotic.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Penicillin is a group of beta-lactam antibiotics used to treat bacterial infections.",
+        "source_name": "Medical Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_142",
+    "domain": "health_medicine",
+    "category": "health",
+    "claim": "Vitamin D helps the body absorb calcium.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Vitamin D promotes calcium absorption in the gut and maintains bone health.",
+        "source_name": "Medical Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_143",
+    "domain": "health_medicine",
+    "category": "health",
+    "claim": "All headaches are caused by brain tumors.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Most headaches are primary headaches such as tension headaches or migraines, not brain tumors.",
+        "source_name": "Medical Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_144",
+    "domain": "health_medicine",
+    "category": "health",
+    "claim": "Regular physical exercise improves cardiovascular health.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Regular aerobic exercise strengthens the heart and improves cardiovascular health.",
+        "source_name": "Medical Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_145",
+    "domain": "space_astronomy",
+    "category": "space",
+    "claim": "Jupiter is the largest planet in the Solar System.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Jupiter is the fifth planet from the Sun and the largest in the Solar System.",
+        "source_name": "NASA / Astronomy",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_146",
+    "domain": "space_astronomy",
+    "category": "space",
+    "claim": "Mars is often called the Red Planet.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Mars is known as the Red Planet due to iron oxide on its surface.",
+        "source_name": "NASA / Astronomy",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_147",
+    "domain": "space_astronomy",
+    "category": "space",
+    "claim": "Mercury is the closest planet to the Sun.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Mercury is the first and innermost planet from the Sun.",
+        "source_name": "NASA / Astronomy",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_148",
+    "domain": "space_astronomy",
+    "category": "space",
+    "claim": "The Moon orbits the Earth.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "The Moon is Earth's only natural satellite and orbits Earth.",
+        "source_name": "NASA / Astronomy",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_149",
+    "domain": "space_astronomy",
+    "category": "space",
+    "claim": "Venus is the coldest planet in the Solar System.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Venus is the hottest planet in the Solar System due to its thick greenhouse atmosphere.",
+        "source_name": "NASA / Astronomy",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_150",
+    "domain": "space_astronomy",
+    "category": "space",
+    "claim": "Saturn is known for its prominent ring system.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Saturn has the most extensive and prominent planetary ring system in the Solar System.",
+        "source_name": "NASA / Astronomy",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_151",
+    "domain": "space_astronomy",
+    "category": "space",
+    "claim": "Pluto is the largest planet in the Solar System.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Pluto is a dwarf planet in the Kuiper belt, smaller than Earth's Moon.",
+        "source_name": "NASA / Astronomy",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_152",
+    "domain": "space_astronomy",
+    "category": "space",
+    "claim": "The James Webb Space Telescope observes the universe in infrared light.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "The James Webb Space Telescope is optimized primarily for infrared astronomy.",
+        "source_name": "NASA / Astronomy",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_153",
+    "domain": "space_astronomy",
+    "category": "space",
+    "claim": "There are eight recognized planets in the Solar System.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "The Solar System has eight officially recognized planets.",
+        "source_name": "NASA / Astronomy",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_154",
+    "domain": "space_astronomy",
+    "category": "space",
+    "claim": "The Sun is a star.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "The Sun is a G-type main-sequence star at the center of the Solar System.",
+        "source_name": "NASA / Astronomy",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_155",
+    "domain": "space_astronomy",
+    "category": "space",
+    "claim": "Earth has five natural moons.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Earth has one permanent natural satellite, the Moon.",
+        "source_name": "NASA / Astronomy",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_156",
+    "domain": "space_astronomy",
+    "category": "space",
+    "claim": "Light from the Sun takes approximately 8 minutes to reach Earth.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Sunlight takes about 8 minutes and 20 seconds to travel from the Sun to Earth.",
+        "source_name": "NASA / Astronomy",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_157",
+    "domain": "space_astronomy",
+    "category": "space",
+    "claim": "Neptune is closer to the Sun than Earth.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Neptune is the eighth and farthest known planet from the Sun.",
+        "source_name": "NASA / Astronomy",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_158",
+    "domain": "space_astronomy",
+    "category": "space",
+    "claim": "The Milky Way is a spiral galaxy.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "The Milky Way is a barred spiral galaxy containing our Solar System.",
+        "source_name": "NASA / Astronomy",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_159",
+    "domain": "economics_education",
+    "category": "econ_edu",
+    "claim": "Inflation measures the rate at which the general level of prices for goods and services rises.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Inflation is the general increase in prices and fall in the purchasing value of money over time.",
+        "source_name": "Economic & Academic Reference",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_160",
+    "domain": "economics_education",
+    "category": "econ_edu",
+    "claim": "Gross Domestic Product measures the total monetary value of goods and services produced within a country.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "GDP is the total monetary value of all finished goods and services made within a country during a specific period.",
+        "source_name": "Economic & Academic Reference",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_161",
+    "domain": "economics_education",
+    "category": "econ_edu",
+    "claim": "The Federal Reserve is the central banking system of the United States.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "The Federal Reserve System is the central bank of the United States.",
+        "source_name": "Economic & Academic Reference",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_162",
+    "domain": "economics_education",
+    "category": "econ_edu",
+    "claim": "Hyperinflation means prices are falling rapidly.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Hyperinflation refers to very high and typically accelerating price inflation.",
+        "source_name": "Economic & Academic Reference",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_163",
+    "domain": "economics_education",
+    "category": "econ_edu",
+    "claim": "Supply and demand influence market prices.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "In market economics, prices are determined by the interaction of supply and demand.",
+        "source_name": "Economic & Academic Reference",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_164",
+    "domain": "economics_education",
+    "category": "econ_edu",
+    "claim": "The New York Stock Exchange is located in London.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "The New York Stock Exchange is located on Wall Street in New York City.",
+        "source_name": "Economic & Academic Reference",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_165",
+    "domain": "economics_education",
+    "category": "econ_edu",
+    "claim": "Harvard University was founded in 1636.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Harvard University is a private Ivy League research university established in 1636.",
+        "source_name": "Economic & Academic Reference",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_166",
+    "domain": "economics_education",
+    "category": "econ_edu",
+    "claim": "Oxford University is located in France.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "The University of Oxford is a collegiate research university in Oxford, England.",
+        "source_name": "Economic & Academic Reference",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_167",
+    "domain": "economics_education",
+    "category": "econ_edu",
+    "claim": "UNESCO is a specialized agency of the United Nations.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "UNESCO is a specialized agency of the United Nations aimed at promoting world peace through education, science, and culture.",
+        "source_name": "Economic & Academic Reference",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_168",
+    "domain": "economics_education",
+    "category": "econ_edu",
+    "claim": "A monopoly exists when a single seller dominates a market.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "A monopoly is a market structure characterized by a single seller with no close substitutes.",
+        "source_name": "Economic & Academic Reference",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_169",
+    "domain": "economics_education",
+    "category": "econ_edu",
+    "claim": "Bitcoin was introduced in 2009.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Bitcoin was released as open-source software in January 2009.",
+        "source_name": "Economic & Academic Reference",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_170",
+    "domain": "economics_education",
+    "category": "econ_edu",
+    "claim": "The World Bank provides loans and grants to developing countries.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "The World Bank is an international financial institution that provides loans and grants to governments of low- and middle-income countries.",
+        "source_name": "Economic & Academic Reference",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_171",
+    "domain": "economics_education",
+    "category": "econ_edu",
+    "claim": "U.S. inflation dropped to 0% annually in May 2024.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "In May 2024, monthly CPI was 0.0%, while annual 12-month inflation remained 3.3%.",
+        "source_name": "Economic & Academic Reference",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_172",
+    "domain": "economics_education",
+    "category": "econ_edu",
+    "claim": "MIT is located in Cambridge, Massachusetts.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "The Massachusetts Institute of Technology (MIT) is located in Cambridge, Massachusetts.",
+        "source_name": "Economic & Academic Reference",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_173",
+    "domain": "economics_education",
+    "category": "econ_edu",
+    "claim": "Unemployment rate is the percentage of the labor force that is jobless and seeking work.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "The unemployment rate measures the share of workers in the labor force who are unemployed and actively seeking employment.",
+        "source_name": "Economic & Academic Reference",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_174",
+    "domain": "economics_education",
+    "category": "econ_edu",
+    "claim": "Deflation is a sustained increase in the general price level.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Deflation is a decrease in the general price level of goods and services.",
+        "source_name": "Economic & Academic Reference",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_175",
+    "domain": "edge_cases",
+    "category": "incomplete",
+    "claim": "national science day is on",
+    "expected_verdict": "UNVERIFIED",
+    "evidence": [
+      {
+        "snippet": "National Science Day is celebrated in India on 28 February.",
+        "source_name": "Gov",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_176",
+    "domain": "edge_cases",
+    "category": "incomplete",
+    "claim": "albert einstein was born",
+    "expected_verdict": "UNVERIFIED",
+    "evidence": [
+      {
+        "snippet": "Albert Einstein was born in 1879.",
+        "source_name": "Wiki",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_177",
+    "domain": "edge_cases",
+    "category": "incomplete",
+    "claim": "virat kohli scored",
+    "expected_verdict": "UNVERIFIED",
+    "evidence": [
+      {
+        "snippet": "Virat Kohli scored 9,230 Test runs.",
+        "source_name": "ESPN",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_178",
+    "domain": "edge_cases",
+    "category": "incomplete",
+    "claim": "water boils at",
+    "expected_verdict": "UNVERIFIED",
+    "evidence": [
+      {
+        "snippet": "Water boils at 100 degrees Celsius.",
+        "source_name": "Sci",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_179",
+    "domain": "edge_cases",
+    "category": "question",
+    "claim": "Who invented the telephone?",
+    "expected_verdict": "UNVERIFIED",
+    "evidence": [
+      {
+        "snippet": "Alexander Graham Bell invented the telephone.",
+        "source_name": "Wiki",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_180",
+    "domain": "edge_cases",
+    "category": "question",
+    "claim": "When did World War II end?",
+    "expected_verdict": "UNVERIFIED",
+    "evidence": [
+      {
+        "snippet": "World War II ended in 1945.",
+        "source_name": "Hist",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_181",
+    "domain": "edge_cases",
+    "category": "question",
+    "claim": "Is Tokyo the capital of Japan?",
+    "expected_verdict": "UNVERIFIED",
+    "evidence": [
+      {
+        "snippet": "Tokyo is the capital of Japan.",
+        "source_name": "Atlas",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_182",
+    "domain": "edge_cases",
+    "category": "opinion",
+    "claim": "I think pizza is the best food in the world.",
+    "expected_verdict": "UNVERIFIED",
+    "evidence": [
+      {
+        "snippet": "Pizza is a dish of Italian origin.",
+        "source_name": "Wiki",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_183",
+    "domain": "edge_cases",
+    "category": "opinion",
+    "claim": "In my opinion, classical music is better than pop.",
+    "expected_verdict": "UNVERIFIED",
+    "evidence": [
+      {
+        "snippet": "Classical music is art music.",
+        "source_name": "Wiki",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_184",
+    "domain": "edge_cases",
+    "category": "ambiguous",
+    "claim": "It happened in 2020.",
+    "expected_verdict": "UNVERIFIED",
+    "evidence": [
+      {
+        "snippet": "Many events happened in 2020.",
+        "source_name": "News",
+        "reliability_tier": "web_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_185",
+    "domain": "edge_cases",
+    "category": "ambiguous",
+    "claim": "The temperature is 100.",
+    "expected_verdict": "UNVERIFIED",
+    "evidence": [
+      {
+        "snippet": "Water boils at 100 degrees Celsius.",
+        "source_name": "Sci",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_186",
+    "domain": "edge_cases",
+    "category": "irrelevant_evidence",
+    "claim": "Mount Everest is the highest mountain above sea level.",
+    "expected_verdict": "UNVERIFIED",
+    "evidence": [
+      {
+        "snippet": "The Himalayas are a mountain range in Asia separating the Indian subcontinent from the Tibetan Plateau.",
+        "source_name": "Wikipedia: Himalayas",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_187",
+    "domain": "edge_cases",
+    "category": "irrelevant_evidence",
+    "claim": "Neil Armstrong walked on the Moon in 1969.",
+    "expected_verdict": "UNVERIFIED",
+    "evidence": [
+      {
+        "snippet": "Bananas are an elongated edible fruit produced by several kinds of large herbaceous flowering plants.",
+        "source_name": "Food Wiki",
+        "reliability_tier": "web_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_188",
+    "domain": "edge_cases",
+    "category": "irrelevant_evidence",
+    "claim": "Python was created by Guido van Rossum.",
+    "expected_verdict": "UNVERIFIED",
+    "evidence": [
+      {
+        "snippet": "Burmese pythons are large nonvenomous constrictor snakes native to Southeast Asia.",
+        "source_name": "Zoo Guide",
+        "reliability_tier": "web_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_189",
+    "domain": "edge_cases",
+    "category": "irrelevant_evidence",
+    "claim": "Java was originally developed at Sun Microsystems.",
+    "expected_verdict": "UNVERIFIED",
+    "evidence": [
+      {
+        "snippet": "Java is a volcanic island in Indonesia with a population exceeding 150 million.",
+        "source_name": "Travel",
+        "reliability_tier": "web_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_190",
+    "domain": "edge_cases",
+    "category": "approximate",
+    "claim": "The marathon distance is approximately 42 kilometers.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "The official distance of a marathon race is 42.195 kilometers.",
+        "source_name": "World Athletics",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_191",
+    "domain": "edge_cases",
+    "category": "approximate",
+    "claim": "Earth's circumference is roughly 40,000 kilometers.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "The equatorial circumference of Earth is about 40,075 kilometers.",
+        "source_name": "NASA",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_192",
+    "domain": "edge_cases",
+    "category": "approximate",
+    "claim": "A leap year occurs approximately every 4 years.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "In the Gregorian calendar, a leap year occurs every 4 years, with century exceptions.",
+        "source_name": "Observatory",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_193",
+    "domain": "edge_cases",
+    "category": "negative",
+    "claim": "Penguins cannot fly.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Penguins are flightless aquatic birds adapted for swimming rather than flying.",
+        "source_name": "Ornithology",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_194",
+    "domain": "edge_cases",
+    "category": "negative",
+    "claim": "Bats are not birds.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Bats are mammals of the order Chiroptera, not birds.",
+        "source_name": "Biology",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_195",
+    "domain": "edge_cases",
+    "category": "negative",
+    "claim": "Switzerland is not a member of the European Union.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Switzerland is not a member state of the European Union.",
+        "source_name": "EU",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_196",
+    "domain": "edge_cases",
+    "category": "negative",
+    "claim": "Sound cannot travel through empty space.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Sound cannot propagate through a vacuum because it requires a material medium.",
+        "source_name": "Physics",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_197",
+    "domain": "edge_cases",
+    "category": "conflicting",
+    "claim": "Coffee consumption increases the risk of heart disease.",
+    "expected_verdict": "CONFLICTING",
+    "evidence": [
+      {
+        "snippet": "A clinical study reported that heavy coffee consumption is associated with increased cardiovascular risk.",
+        "source_name": "Journal A",
+        "reliability_tier": "primary_source"
+      },
+      {
+        "snippet": "A large meta-analysis found that moderate coffee consumption does not increase the risk of heart disease.",
+        "source_name": "Journal B",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "dev_198",
+    "domain": "edge_cases",
+    "category": "conflicting",
+    "claim": "The new tax policy reduced unemployment in 2024.",
+    "expected_verdict": "CONFLICTING",
+    "evidence": [
+      {
+        "snippet": "Government data showed the 2024 tax policy reduced unemployment across manufacturing regions.",
+        "source_name": "Ministry Report",
+        "reliability_tier": "primary_source"
+      },
+      {
+        "snippet": "An independent economic review concluded the 2024 tax policy did not reduce unemployment.",
+        "source_name": "Economic Institute",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_199",
+    "domain": "edge_cases",
+    "category": "conflicting",
+    "claim": "Remote work improved average employee productivity in 2023.",
+    "expected_verdict": "CONFLICTING",
+    "evidence": [
+      {
+        "snippet": "A 2023 survey found that remote work improved employee productivity by 5 percent.",
+        "source_name": "Workplace Study",
+        "reliability_tier": "established_press"
+      },
+      {
+        "snippet": "A 2023 study concluded that remote work reduced average employee productivity.",
+        "source_name": "Labor Review",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "dev_200",
+    "domain": "edge_cases",
+    "category": "conflicting",
+    "claim": "Electric vehicle subsidies lowered urban emissions in 2023.",
+    "expected_verdict": "CONFLICTING",
+    "evidence": [
+      {
+        "snippet": "City transport data showed electric vehicle subsidies lowered urban emissions in 2023.",
+        "source_name": "City Report",
+        "reliability_tier": "primary_source"
+      },
+      {
+        "snippet": "An environmental audit found electric vehicle subsidies did not lower urban emissions in 2023.",
+        "source_name": "Audit Group",
+        "reliability_tier": "established_press"
+      }
+    ]
+  }
+]

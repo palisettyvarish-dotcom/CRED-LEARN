@@ -1,0 +1,1425 @@
+[
+  {
+    "id": "hold_001",
+    "domain": "science_tech",
+    "category": "correct",
+    "claim": "Carbon dioxide is a greenhouse gas.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Carbon dioxide is a primary greenhouse gas that traps heat in Earth's atmosphere.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_002",
+    "domain": "science_tech",
+    "category": "correct",
+    "claim": "The chemical formula for water is H2O.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Water is an inorganic compound with the chemical formula H2O.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_003",
+    "domain": "science_tech",
+    "category": "correct",
+    "claim": "Gravity pulls objects toward the center of the Earth.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Earth's gravity attracts objects with mass toward the center of the planet.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_004",
+    "domain": "science_tech",
+    "category": "correct",
+    "claim": "Hydrogen is the lightest chemical element.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Hydrogen is the chemical element with atomic number 1 and is the lightest element.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_005",
+    "domain": "science_tech",
+    "category": "correct",
+    "claim": "Copper is a good conductor of electricity.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Copper has high electrical conductivity and is widely used in electrical wiring.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_006",
+    "domain": "science_tech",
+    "category": "correct",
+    "claim": "The human body has 206 bones in adulthood.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "An adult human skeleton consists of 206 bones.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_007",
+    "domain": "science_tech",
+    "category": "correct",
+    "claim": "Mitosis is a process of cell division.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Mitosis is a part of the cell cycle in which replicated chromosomes are separated into two new nuclei.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_008",
+    "domain": "science_tech",
+    "category": "incorrect",
+    "claim": "Water freezes at 50 degrees Celsius at standard pressure.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Pure water freezes at 0 degrees Celsius at standard atmospheric pressure.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_009",
+    "domain": "science_tech",
+    "category": "incorrect",
+    "claim": "Helium has atomic number 10.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Helium is a chemical element with atomic number 2.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_010",
+    "domain": "science_tech",
+    "category": "incorrect",
+    "claim": "Spiders are insects with six legs.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Spiders are arachnids that have eight legs, not six-legged insects.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_011",
+    "domain": "science_tech",
+    "category": "incorrect",
+    "claim": "The Earth is a flat disk.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Scientific evidence confirms that the Earth is an oblate spheroid.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_012",
+    "domain": "science_tech",
+    "category": "incorrect",
+    "claim": "Plants absorb oxygen to perform photosynthesis.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Plants absorb carbon dioxide and water during photosynthesis and release oxygen.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_013",
+    "domain": "science_tech",
+    "category": "negative",
+    "claim": "Pure water does not conduct electricity well.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Pure distilled water is a poor conductor of electricity.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_014",
+    "domain": "science_tech",
+    "category": "approximate",
+    "claim": "The speed of light in vacuum is approximately 300,000 kilometers per second.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Light travels in a vacuum at 299,792 kilometers per second.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_015",
+    "domain": "science_tech",
+    "category": "irrelevant",
+    "claim": "Graphene is a single layer of carbon atoms.",
+    "expected_verdict": "UNVERIFIED",
+    "evidence": [
+      {
+        "snippet": "Grapes are berries that grow in clusters on deciduous woody vines.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_016",
+    "domain": "history",
+    "category": "correct",
+    "claim": "The American Declaration of Independence was adopted in 1776.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "The Continental Congress adopted the Declaration of Independence on July 4, 1776.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_017",
+    "domain": "history",
+    "category": "correct",
+    "claim": "The Soviet Union dissolved in 1991.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "The dissolution of the Soviet Union occurred on 26 December 1991.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_018",
+    "domain": "history",
+    "category": "correct",
+    "claim": "Alexander Graham Bell was born in 1847.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Alexander Graham Bell (1847\u20131922) was a Scottish-born inventor and scientist.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_019",
+    "domain": "history",
+    "category": "correct",
+    "claim": "Mahatma Gandhi died in 1948.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Mahatma Gandhi (1869\u20131948) was an Indian lawyer and anti-colonial nationalist.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_020",
+    "domain": "history",
+    "category": "correct",
+    "claim": "The Wright brothers achieved powered flight in 1903.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Orville and Wilbur Wright made the first controlled, sustained powered flight in December 1903.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_021",
+    "domain": "history",
+    "category": "incorrect",
+    "claim": "The Soviet Union dissolved in 1965.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "The Soviet Union formally dissolved in December 1991.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_022",
+    "domain": "history",
+    "category": "incorrect",
+    "claim": "Alexander Graham Bell was born in 1910.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Alexander Graham Bell (1847\u20131922) was born in Edinburgh.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_023",
+    "domain": "history",
+    "category": "incorrect",
+    "claim": "The Wright brothers first flew in 1945.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "The Wright brothers achieved the first powered flight in 1903.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_024",
+    "domain": "history",
+    "category": "incorrect",
+    "claim": "Rome was founded in the 20th century.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Ancient Rome was founded in the 8th century BC according to historical tradition.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_025",
+    "domain": "history",
+    "category": "incorrect",
+    "claim": "Marie Curie was born in 1950.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Marie Curie (1867\u20131934) was a Polish and naturalized-French physicist and chemist.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_026",
+    "domain": "history",
+    "category": "correct",
+    "claim": "The Renaissance began in Italy.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "The Renaissance was a cultural movement that began in Florence, Italy, in the 14th century.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_027",
+    "domain": "history",
+    "category": "correct",
+    "claim": "Nikola Tesla died in 1943.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Nikola Tesla (1856\u20131943) was a Serbian-American inventor.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_028",
+    "domain": "history",
+    "category": "irrelevant",
+    "claim": "The Battle of Waterloo occurred in 1815.",
+    "expected_verdict": "UNVERIFIED",
+    "evidence": [
+      {
+        "snippet": "Waterloo is a city in Ontario, Canada known for its universities.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_029",
+    "domain": "history",
+    "category": "incomplete",
+    "claim": "The Industrial Revolution started in",
+    "expected_verdict": "UNVERIFIED",
+    "evidence": [
+      {
+        "snippet": "The Industrial Revolution began in Great Britain in the 18th century.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_030",
+    "domain": "history",
+    "category": "question",
+    "claim": "When was the Eiffel Tower built?",
+    "expected_verdict": "UNVERIFIED",
+    "evidence": [
+      {
+        "snippet": "The Eiffel Tower was completed in 1889.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_031",
+    "domain": "geography",
+    "category": "correct",
+    "claim": "London is the capital of the United Kingdom.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "London is the capital and largest city of England and the United Kingdom.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_032",
+    "domain": "geography",
+    "category": "correct",
+    "claim": "Beijing is the capital of China.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Beijing is the capital city of the People's Republic of China.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_033",
+    "domain": "geography",
+    "category": "correct",
+    "claim": "Rome is the capital of Italy.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Rome is the capital city of Italy.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_034",
+    "domain": "geography",
+    "category": "correct",
+    "claim": "Cairo is the capital of Egypt.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Cairo is the capital of Egypt and the largest city in the Arab world.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_035",
+    "domain": "geography",
+    "category": "correct",
+    "claim": "Asia is the largest continent by land area.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Asia is Earth's largest and most populous continent.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_036",
+    "domain": "geography",
+    "category": "correct",
+    "claim": "The Andes is the longest continental mountain range.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "The Andes is the longest continental mountain range in the world, located in South America.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_037",
+    "domain": "geography",
+    "category": "incorrect",
+    "claim": "Istanbul is the capital of Turkey.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Ankara is the capital of Turkey, whereas Istanbul is its largest city.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_038",
+    "domain": "geography",
+    "category": "incorrect",
+    "claim": "Zurich is the capital of Switzerland.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Bern serves as the de facto capital of Switzerland.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_039",
+    "domain": "geography",
+    "category": "incorrect",
+    "claim": "The Sahara Desert is in South America.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "The Sahara Desert is located in North Africa.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_040",
+    "domain": "geography",
+    "category": "incorrect",
+    "claim": "New York City is the capital of the United States.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Washington, D.C. is the capital of the United States.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_041",
+    "domain": "geography",
+    "category": "incorrect",
+    "claim": "Madrid is the capital of Portugal.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Lisbon is the capital of Portugal; Madrid is the capital of Spain.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_042",
+    "domain": "geography",
+    "category": "negative",
+    "claim": "Monaco does not border Germany.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Monaco is a microstate on the French Riviera bordered by France and the Mediterranean Sea.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_043",
+    "domain": "geography",
+    "category": "irrelevant",
+    "claim": "Greenland is the world's largest island.",
+    "expected_verdict": "UNVERIFIED",
+    "evidence": [
+      {
+        "snippet": "Greenland sharks can live for hundreds of years in Arctic waters.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_044",
+    "domain": "geography",
+    "category": "approximate",
+    "claim": "The Amazon River is approximately 6,400 kilometers long.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "The length of the Amazon River is approximately 6,400 kilometers.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_045",
+    "domain": "geography",
+    "category": "ambiguous",
+    "claim": "It is the capital city.",
+    "expected_verdict": "UNVERIFIED",
+    "evidence": [
+      {
+        "snippet": "Paris is the capital of France.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_046",
+    "domain": "sports",
+    "category": "milestone",
+    "claim": "Sachin Tendulkar scored 10000 Test runs.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Sachin Tendulkar scored 15,921 runs in Test cricket.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_047",
+    "domain": "sports",
+    "category": "milestone",
+    "claim": "Ricky Ponting scored 10000 Test runs.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Ricky Ponting scored 13,378 runs in Test cricket.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_048",
+    "domain": "sports",
+    "category": "milestone",
+    "claim": "MS Dhoni scored 5000 ODI runs.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "MS Dhoni scored 10,773 runs in ODI cricket.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_049",
+    "domain": "sports",
+    "category": "milestone",
+    "claim": "LeBron James scored 30000 NBA career points.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "LeBron James has scored over 40,000 career points in the NBA.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_050",
+    "domain": "sports",
+    "category": "milestone",
+    "claim": "Wayne Gretzky scored 800 NHL goals.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Wayne Gretzky scored 894 goals in his NHL career.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_051",
+    "domain": "sports",
+    "category": "exact",
+    "claim": "Sachin Tendulkar scored exactly 10000 Test runs.",
+    "expected_verdict": "UNVERIFIED",
+    "evidence": [
+      {
+        "snippet": "Sachin Tendulkar scored 15,921 runs in Test cricket.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_052",
+    "domain": "sports",
+    "category": "format_mismatch",
+    "claim": "MS Dhoni scored 5000 Test runs.",
+    "expected_verdict": "UNVERIFIED",
+    "evidence": [
+      {
+        "snippet": "MS Dhoni scored 10,773 runs in ODI cricket.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_053",
+    "domain": "sports",
+    "category": "incorrect_milestone",
+    "claim": "Sachin Tendulkar scored 30000 Test runs.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Sachin Tendulkar finished his Test career with a total of 15,921 runs in Test cricket.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_054",
+    "domain": "sports",
+    "category": "correct",
+    "claim": "France won the 2018 FIFA World Cup.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "France won the 2018 FIFA World Cup by defeating Croatia 4-2 in the final.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_055",
+    "domain": "sports",
+    "category": "incorrect",
+    "claim": "Brazil won the 2018 FIFA World Cup.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "France won the 2018 FIFA World Cup.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_056",
+    "domain": "sports",
+    "category": "correct",
+    "claim": "Cricket matches in Test format can last up to five days.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Test cricket matches are scheduled to last up to five days.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_057",
+    "domain": "sports",
+    "category": "incorrect",
+    "claim": "A standard football match has three halves of 45 minutes.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "A standard association football match consists of two halves of 45 minutes each.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_058",
+    "domain": "sports",
+    "category": "correct",
+    "claim": "The Summer Olympics are held every four years.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "The Summer Olympic Games are normally held once every four years.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_059",
+    "domain": "sports",
+    "category": "incorrect",
+    "claim": "Golf is played on an ice rink.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Golf is played outdoors on a grass course.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_060",
+    "domain": "sports",
+    "category": "irrelevant",
+    "claim": "Babe Ruth hit 714 home runs.",
+    "expected_verdict": "UNVERIFIED",
+    "evidence": [
+      {
+        "snippet": "Baseball caps are worn by players and fans around the world.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_061",
+    "domain": "mathematics",
+    "category": "math",
+    "claim": "9 * 9 = 81.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": []
+  },
+  {
+    "id": "hold_062",
+    "domain": "mathematics",
+    "category": "math",
+    "claim": "25% of 400 equals 100.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": []
+  },
+  {
+    "id": "hold_063",
+    "domain": "mathematics",
+    "category": "math",
+    "claim": "The square root of 225 is 15.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": []
+  },
+  {
+    "id": "hold_064",
+    "domain": "mathematics",
+    "category": "math",
+    "claim": "9 * 9 = 72.",
+    "expected_verdict": "REFUTED",
+    "evidence": []
+  },
+  {
+    "id": "hold_065",
+    "domain": "mathematics",
+    "category": "math",
+    "claim": "20% of 100 equals 35.",
+    "expected_verdict": "REFUTED",
+    "evidence": []
+  },
+  {
+    "id": "hold_066",
+    "domain": "mathematics",
+    "category": "correct",
+    "claim": "An equilateral triangle has three equal sides.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "An equilateral triangle is a triangle in which all three sides have the same length.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_067",
+    "domain": "economics",
+    "category": "correct",
+    "claim": "Japan's official currency is the Yen.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "The yen is the official currency of Japan.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_068",
+    "domain": "economics",
+    "category": "correct",
+    "claim": "The Euro is used in Germany.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Germany is a member of the Eurozone and uses the euro as its currency.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_069",
+    "domain": "economics",
+    "category": "incorrect",
+    "claim": "The official currency of the United Kingdom is the Dollar.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "The pound sterling is the official currency of the United Kingdom.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_070",
+    "domain": "economics",
+    "category": "incorrect",
+    "claim": "A recession represents rapid economic expansion.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "A recession is a significant decline in economic activity spread across the economy.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_071",
+    "domain": "health",
+    "category": "correct",
+    "claim": "Antibiotics treat bacterial infections.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Antibiotics are medications used to prevent and treat bacterial infections.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_072",
+    "domain": "health",
+    "category": "correct",
+    "claim": "Calcium is important for bone strength.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Calcium is an essential mineral needed to build and maintain strong bones.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_073",
+    "domain": "health",
+    "category": "incorrect",
+    "claim": "Vaccines cause autism.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Extensive scientific studies have found no link between vaccines and autism.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_074",
+    "domain": "health",
+    "category": "incorrect",
+    "claim": "Diabetes is contagious through coughing.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Diabetes is a non-communicable metabolic condition and cannot be spread by coughing.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_075",
+    "domain": "health",
+    "category": "negative",
+    "claim": "Influenza is not caused by bacteria.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Influenza is a contagious respiratory illness caused by influenza viruses, not bacteria.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_076",
+    "domain": "space",
+    "category": "correct",
+    "claim": "The Moon has lower gravity than Earth.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "The surface gravity on the Moon is about one-sixth of Earth's gravity.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_077",
+    "domain": "space",
+    "category": "correct",
+    "claim": "Halley's Comet is visible from Earth roughly every 75 to 76 years.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Halley's Comet is a short-period comet visible from Earth every 75-76 years.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_078",
+    "domain": "space",
+    "category": "incorrect",
+    "claim": "Jupiter is smaller than Mercury.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Jupiter is the largest planet in the Solar System, while Mercury is the smallest.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_079",
+    "domain": "space",
+    "category": "incorrect",
+    "claim": "The Sun orbits around Mars.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Mars and the other planets orbit around the Sun.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_080",
+    "domain": "general",
+    "category": "correct",
+    "claim": "Honeybees produce honey from flower nectar.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Honeybees collect nectar from flowers and convert it into honey.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_081",
+    "domain": "general",
+    "category": "correct",
+    "claim": "The piano is a musical instrument with keys.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "The piano is a keyboard musical instrument played by pressing keys.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_082",
+    "domain": "general",
+    "category": "incorrect",
+    "claim": "Ostriches can fly across oceans.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Ostriches are flightless birds native to Africa.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_083",
+    "domain": "general",
+    "category": "opinion",
+    "claim": "In my opinion, winter is the worst season.",
+    "expected_verdict": "UNVERIFIED",
+    "evidence": [
+      {
+        "snippet": "Winter is the coldest season of the year.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_084",
+    "domain": "general",
+    "category": "incomplete",
+    "claim": "The speed of sound in",
+    "expected_verdict": "UNVERIFIED",
+    "evidence": [
+      {
+        "snippet": "The speed of sound in dry air is 343 m/s.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_085",
+    "domain": "general",
+    "category": "irrelevant",
+    "claim": "Marie Curie discovered polonium.",
+    "expected_verdict": "UNVERIFIED",
+    "evidence": [
+      {
+        "snippet": "Poland is a country in Central Europe.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_086",
+    "domain": "education",
+    "category": "correct",
+    "claim": "Stanford University is located in California.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Stanford University is a private research university in Stanford, California.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_087",
+    "domain": "education",
+    "category": "incorrect",
+    "claim": "Cambridge University is located in Australia.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "The University of Cambridge is a collegiate research university in Cambridge, England.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_088",
+    "domain": "politics",
+    "category": "correct",
+    "claim": "The United Nations has 193 member states.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "The United Nations currently comprises 193 member states.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_089",
+    "domain": "politics",
+    "category": "incorrect",
+    "claim": "Antarctica is a sovereign country with a seat at the United Nations.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Antarctica is not a sovereign country and has no seat at the United Nations.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_090",
+    "domain": "science_tech",
+    "category": "correct",
+    "claim": "Photosynthesis releases oxygen as a byproduct.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "During photosynthesis, green plants convert carbon dioxide and water into glucose and release oxygen.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_091",
+    "domain": "science_tech",
+    "category": "incorrect",
+    "claim": "Humans have four kidneys.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Humans normally have two kidneys.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_092",
+    "domain": "sports",
+    "category": "milestone",
+    "claim": "Brian Lara scored 10000 Test runs.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Brian Lara scored 11,953 runs in Test cricket.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_093",
+    "domain": "sports",
+    "category": "milestone",
+    "claim": "Jacques Kallis scored 10000 Test runs.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Jacques Kallis scored 13,289 runs in Test cricket.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_094",
+    "domain": "geography",
+    "category": "correct",
+    "claim": "Seoul is the capital of South Korea.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "Seoul is the capital and largest metropolis of South Korea.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_095",
+    "domain": "geography",
+    "category": "incorrect",
+    "claim": "Osaka is the capital of South Korea.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "Seoul is the capital of South Korea; Osaka is a city in Japan.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_096",
+    "domain": "history",
+    "category": "correct",
+    "claim": "The Great Fire of London occurred in 1666.",
+    "expected_verdict": "SUPPORTED",
+    "evidence": [
+      {
+        "snippet": "The Great Fire of London swept through the city in September 1666.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_097",
+    "domain": "history",
+    "category": "incorrect",
+    "claim": "The Great Fire of London occurred in 1966.",
+    "expected_verdict": "REFUTED",
+    "evidence": [
+      {
+        "snippet": "The Great Fire of London happened in September 1666.",
+        "source_name": "Held-Out Reference",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_098",
+    "domain": "economics",
+    "category": "conflicting",
+    "claim": "Minimum wage increases reduced retail employment in City X.",
+    "expected_verdict": "CONFLICTING",
+    "evidence": [
+      {
+        "snippet": "A 2024 municipal report found minimum wage increases reduced retail employment in City X.",
+        "source_name": "City Audit",
+        "reliability_tier": "primary_source"
+      },
+      {
+        "snippet": "An independent university study concluded minimum wage increases did not reduce retail employment in City X.",
+        "source_name": "Econ Dept",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_099",
+    "domain": "health",
+    "category": "conflicting",
+    "claim": "Low-dose aspirin prevents first heart attacks in healthy adults.",
+    "expected_verdict": "CONFLICTING",
+    "evidence": [
+      {
+        "snippet": "Earlier trials suggested low-dose aspirin prevents first heart attacks in healthy adults.",
+        "source_name": "Cardio Review",
+        "reliability_tier": "primary_source"
+      },
+      {
+        "snippet": "Recent clinical guidelines state low-dose aspirin does not prevent first heart attacks in most healthy adults without bleeding risk.",
+        "source_name": "Medical Board",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_100",
+    "domain": "politics",
+    "category": "conflicting",
+    "claim": "The 2024 congestion charge decreased downtown traffic.",
+    "expected_verdict": "CONFLICTING",
+    "evidence": [
+      {
+        "snippet": "Transport authorities reported the 2024 congestion charge decreased downtown traffic by 14 percent.",
+        "source_name": "Transit Agency",
+        "reliability_tier": "primary_source"
+      },
+      {
+        "snippet": "An independent traffic audit found the 2024 congestion charge did not decrease downtown traffic.",
+        "source_name": "Traffic Watch",
+        "reliability_tier": "established_press"
+      }
+    ]
+  },
+  {
+    "id": "hold_101",
+    "domain": "education",
+    "category": "conflicting",
+    "claim": "Longer school days improved math test scores in 2023.",
+    "expected_verdict": "CONFLICTING",
+    "evidence": [
+      {
+        "snippet": "District data showed longer school days improved math test scores in 2023.",
+        "source_name": "School Board",
+        "reliability_tier": "primary_source"
+      },
+      {
+        "snippet": "A state evaluation found longer school days did not improve math test scores in 2023.",
+        "source_name": "State Dept",
+        "reliability_tier": "primary_source"
+      }
+    ]
+  },
+  {
+    "id": "hold_102",
+    "domain": "science_tech",
+    "category": "conflicting",
+    "claim": "The experimental battery doubled electric range in cold weather.",
+    "expected_verdict": "CONFLICTING",
+    "evidence": [
+      {
+        "snippet": "Lab testing reported the experimental battery doubled electric range in cold weather.",
+        "source_name": "Lab A",
+        "reliability_tier": "primary_source"
+      },
+      {
+        "snippet": "Independent winter road tests showed the experimental battery did not double electric range in cold weather.",
+        "source_name": "Lab B",
+        "reliability_tier": "established_press"
+      }
+    ]
+  }
+]
