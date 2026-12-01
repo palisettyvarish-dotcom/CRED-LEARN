@@ -7,7 +7,7 @@
 ## 🌟 Key Architecture & Highlights
 
 ```
-truthguard-ai/
+cred-learn-ai/
 ├── extension/                     # Chrome Extension (Manifest V3)
 │   ├── public/
 │   │   ├── manifest.json          # Chrome Manifest V3 configuration

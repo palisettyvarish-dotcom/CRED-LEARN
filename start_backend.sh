@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
-# TruthGuard AI Backend Starter Script
+# CRED LEARN AI Backend Starter Script
 
 DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 cd "$DIR"
 
 echo "=============================================="
-echo "🛡️  TruthGuard AI – Backend Service"
+echo "🛡️  CRED LEARN AI – Backend Service"
 echo "=============================================="
 
 # Activate virtualenv
