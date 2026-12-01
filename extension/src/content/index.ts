@@ -1,5 +1,5 @@
 /**
- * TruthGuard AI - Content Script
+ * CRED LEARN AI - Content Script
  * Detects news/information articles and extracts title, author, date, body content, and user selections.
  * Operates strictly in the background without altering the page or interrupting browsing.
  */
@@ -178,7 +178,7 @@ chrome.runtime.onMessage.addListener((request, _sender, sendResponse) => {
     const selected = window.getSelection()?.toString().trim() || null;
     sendResponse({ success: true, selectedText: selected });
   } else if (request.type === 'PING') {
-    sendResponse({ success: true, message: 'TruthGuard Content Script Active' });
+    sendResponse({ success: true, message: 'CRED LEARN AI Content Script Active' });
   }
   return true;
 });

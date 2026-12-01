@@ -1,5 +1,5 @@
 /**
- * TruthGuard AI - Background Service Worker (Manifest V3)
+ * CRED LEARN AI - Background Service Worker (Manifest V3)
  * Manages side panel opening, context menus, and storage state.
  */
 

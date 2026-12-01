@@ -1,5 +1,5 @@
 /**
- * TruthGuard AI - Extension Type Definitions
+ * CRED LEARN AI - Extension Type Definitions
  */
 
 export type ClaimClassification =

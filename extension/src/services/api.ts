@@ -1,5 +1,5 @@
 /**
- * TruthGuard AI - API Client and Storage Service
+ * CRED LEARN AI - API Client and Storage Service
  */
 
 import { TruthGuardReport, DemoItem, ExtractedPageContent, EvidenceItem, DebertaVerdict, QuizQuestion } from '../types';
