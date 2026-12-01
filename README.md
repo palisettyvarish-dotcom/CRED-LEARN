@@ -91,11 +91,14 @@ cred-learn-ai/
 
 ## 🚀 Setup & Installation Instructions
 
-### Step 1: Start the Backend Service
+### Step 1: Clone & Start the Backend Service
 The backend runs on Python FastAPI and provides the verification engine.
 
 ```bash
-cd /Users/pvarish/.gemini/antigravity/scratch/truthguard-ai
+git clone https://github.com/palisettyvarish-dotcom/CRED-LEARN.git
+cd CRED-LEARN
+cp backend/.env.example backend/.env
+# Add your GEMINI_API_KEY and TAVILY_API_KEY in backend/.env
 ./start_backend.sh
 ```
 
@@ -108,26 +111,23 @@ The server starts on `http://127.0.0.1:8000`. You can verify it at:
 - Health check: `http://127.0.0.1:8000/api/health`
 - Interactive API Docs: `http://127.0.0.1:8000/docs`
 
-#### (Optional) Configuring Google Gemini API Key
-To enable live Gemini LLM claim synthesis, set your key in `backend/.env` or export it:
-```bash
-export GEMINI_API_KEY="your-gemini-api-key"
-```
-
 ---
 
-### Step 2: Load the Extension into Google Chrome
+### Step 2: Build & Load the Extension into Google Chrome
 
-1. Open **Google Chrome** (or Chromium / Brave / Edge).
-2. Navigate to `chrome://extensions/`.
-3. In the top-right corner, turn on **"Developer mode"**.
-4. Click **"Load unpacked"**.
-5. Select the `extension/dist` folder located at:
+1. Build the extension bundle:
+   ```bash
+   cd extension
+   npm install
+   npm run build
    ```
-   /Users/pvarish/.gemini/antigravity/scratch/truthguard-ai/extension/dist
-   ```
-6. The **CRED LEARN AI** extension icon will appear in your Chrome toolbar.
-7. Click the extension icon (or click the Side Panel icon in Chrome) to open the CRED LEARN AI panel!
+2. Open **Google Chrome** (or Chromium / Brave / Edge).
+3. Navigate to `chrome://extensions/`.
+4. In the top-right corner, turn on **"Developer mode"**.
+5. Click **"Load unpacked"**.
+6. Select the `extension/dist` folder inside your cloned `CRED-LEARN` directory.
+7. The **CRED LEARN AI** extension icon will appear in your Chrome toolbar.
+8. Click the extension icon (or click the Side Panel icon in Chrome) to open the CRED LEARN AI panel!
 
 ---
 
@@ -142,8 +142,8 @@ In the side panel, click any of the 4 test buttons:
 
 #### Option B: Test with Sample HTML Pages
 Open the sample test pages in Chrome via `File -> Open File...`:
-- `file:///Users/pvarish/.gemini/antigravity/scratch/truthguard-ai/sample_pages/medical_misinformation_article.html`
-- `file:///Users/pvarish/.gemini/antigravity/scratch/truthguard-ai/sample_pages/verified_space_discovery.html`
+- `sample_pages/medical_misinformation_article.html`
+- `sample_pages/verified_space_discovery.html`
 
 Click **"Analyze Active Page"** in the CRED LEARN AI side panel to see automatic extraction and analysis in action!
 
