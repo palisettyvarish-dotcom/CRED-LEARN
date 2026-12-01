@@ -163,8 +163,12 @@ def verify(
             return _nei_result(confidence=0.0, reason="sports_format_mismatch")
 
         result = _verify_raw(claim_clean, evidence_clean, threshold)
-        # Competing singular-role entity conflict (e.g. Bengaluru vs Mysuru as capital of Karnataka)
-        if alignment.get("competing_entity_conflict") and result["verdict"] == LABEL_SUPPORTED:
+        # Competing singular-role entity conflict or qualified superlative exception
+        if alignment.get("mismatch_reason") == "superlative_exception_conflict":
+            result["verdict"] = LABEL_REFUTED
+            result["confidence"] = max(result["confidence"], 0.88)
+            result["reason"] = "superlative_exception_conflict"
+        elif alignment.get("competing_entity_conflict") and result["verdict"] == LABEL_SUPPORTED:
             result["verdict"] = LABEL_REFUTED
             result["reason"] = "competing_entity_conflict"
         # Numerical milestone / approximate satisfaction (e.g., 9,230 Test runs >= 2000 Test runs)
@@ -197,7 +201,10 @@ def verify(
 
 
 def _verify_raw(claim: str, evidence: str, threshold: float) -> dict:
-    """Run sequence classification with premise=evidence, hypothesis=claim."""
+    """Run sequence classification with premise=evidence, hypothesis=claim.
+    Both premise and hypothesis are lowercased consistently so cased DeBERTa-v3
+    tokenization never treats case differences between premise and hypothesis as contradiction.
+    """
     import torch
 
     cache = _load_raw_model()
@@ -207,8 +214,8 @@ def _verify_raw(claim: str, evidence: str, threshold: float) -> dict:
 
     # Standard NLI order: (premise, hypothesis) = (evidence, claim)
     inputs = tokenizer(
-        evidence,
-        claim,
+        evidence.lower(),
+        claim.lower(),
         truncation=True,
         max_length=MAX_LEN,
         return_tensors="pt",

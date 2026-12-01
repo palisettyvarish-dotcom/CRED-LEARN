@@ -25,7 +25,7 @@ export const Header: React.FC<HeaderProps> = ({
   historyCount,
 }) => {
   return (
-    <header className="sticky top-0 z-30 glass-bar border-b px-3.5 py-2.5 transition-colors duration-200">
+    <header className="sticky top-0 z-40 glass-bar border-b px-3.5 py-2.5 transition-colors duration-200">
       <div className="flex items-center justify-between gap-2">
         {/* Brand */}
         <div className="flex items-center space-x-2.5 min-w-0">

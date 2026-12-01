@@ -231,6 +231,7 @@ async def search_tavily_evidence(
     """
     api_key = (settings.TAVILY_API_KEY or os.getenv("TAVILY_API_KEY", "")).strip()
     if not api_key:
+        logger.warning("[Tavily] TAVILY_API_KEY is not configured; live web search skipped.")
         return []
 
     queries = build_search_queries(claim_text)
@@ -251,14 +252,22 @@ async def search_tavily_evidence(
                     "max_results": max_results,
                     "include_answer": False,
                 }
-                if exclude_domain and "." in exclude_domain:
+                if (
+                    exclude_domain
+                    and "." in exclude_domain
+                    and not exclude_domain.endswith((".truthguard", ".local", ".localhost", "-sample.org"))
+                    and exclude_domain not in ("webpage.analysis", "127.0.0.1", "localhost")
+                ):
                     payload["exclude_domains"] = [exclude_domain]
 
                 resp = await client.post("https://api.tavily.com/search", json=payload)
                 if resp.status_code != 200:
+                    logger.warning(f"[Tavily] Search HTTP {resp.status_code} for query={query[:60]!r}")
                     continue
                 data = resp.json()
-                for r in data.get("results", [])[:max_results]:
+                results = data.get("results", [])
+                logger.info(f"[Tavily] Query={query[:60]!r} returned {len(results)} raw results")
+                for r in results[:max_results]:
                     url = r.get("url", "")
                     content = (r.get("content") or "").strip()
                     title = (r.get("title") or "").strip()
@@ -326,12 +335,20 @@ async def search_local_tavily_bridge(claim_text: str, max_results: int = 3) -> L
     return items
 
 
+_WIKI_CACHE: Dict[str, List[EvidenceItem]] = {}
+
+
 async def search_wikipedia_evidence(claim_text: str) -> List[EvidenceItem]:
     """
     Search Wikipedia API for real encyclopedic corroboration and context on general claims.
     Fetches clean introductory extracts for top matching articles so numbers, dates, and facts
-    are not truncated mid-sentence.
+    are not truncated mid-sentence. Includes subject extraction for lowercase inputs and
+    an in-memory cache to avoid Wikipedia 429 rate limits.
     """
+    cache_key = normalize_search_query(claim_text, max_len=200)
+    if cache_key in _WIKI_CACHE:
+        return [EvidenceItem(**e.model_dump()) for e in _WIKI_CACHE[cache_key]]
+
     evidence_items: List[EvidenceItem] = []
     stopwords = {
         "the", "and", "for", "are", "but", "not", "you", "all", "can", "had",
@@ -345,10 +362,23 @@ async def search_wikipedia_evidence(claim_text: str) -> List[EvidenceItem]:
         return []
 
     search_terms = []
-    # Prioritize proper-noun entity phrase if present (e.g., "Albert Einstein", "Virat Kohli")
+    # 1. Capitalized proper-noun entity phrase (e.g., "Albert Einstein", "Virat Kohli")
     entity_matches = re.findall(r"\b[A-Z][a-z]+(?:\s+[A-Z][a-z]+){1,3}\b", claim_text or "")
     for ent in entity_matches[:1]:
         search_terms.append(ent)
+    # 2. Subject phrase before the main verb (works even for all-lowercase user input!)
+    if not search_terms:
+        subj_split = re.split(
+            r"\b(?:is|are|was|were|has|have|had|scored|won|born|died|boils|freezes|revolves|orbits|invented|discovered|located|founded)\b",
+            cache_key,
+            maxsplit=1,
+            flags=re.IGNORECASE,
+        )
+        subj = re.sub(r"[^\w\s]", " ", subj_split[0]).strip()
+        subj_words = [w for w in subj.split() if len(w) >= 2 and w not in stopwords]
+        if 1 <= len(subj_words) <= 4:
+            search_terms.append(" ".join(subj_words))
+
     for q in queries:
         cleaned = re.sub(r"[^\w\s]", " ", q)
         words = [w for w in cleaned.split() if (len(w) >= 3 or w.isdigit()) and w not in stopwords]
@@ -360,33 +390,37 @@ async def search_wikipedia_evidence(claim_text: str) -> List[EvidenceItem]:
         return []
 
     try:
-        async with httpx.AsyncClient(timeout=4.5) as client:
-            headers = {"User-Agent": "CredLearnAI/1.2 (FactCheckerBot)"}
+        async with httpx.AsyncClient(timeout=5.0) as client:
+            headers = {"User-Agent": "CredLearnAI/1.2 (https://github.com/credlearn-ai; educational-fact-checker)"}
             titles_found: List[Dict[str, str]] = []
             seen_titles: set[str] = set()
-            for term in search_terms:
+            for term in search_terms[:2]:
                 encoded = urllib.parse.quote(term)
                 url = f"https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch={encoded}&utf8=&format=json"
                 resp = await client.get(url, headers=headers)
+                if resp.status_code == 429:
+                    import asyncio as _asyncio
+                    await _asyncio.sleep(0.6)
+                    resp = await client.get(url, headers=headers)
                 if resp.status_code != 200:
                     continue
-                for r in resp.json().get("query", {}).get("search", [])[:3]:
+                added_for_term = 0
+                for r in resp.json().get("query", {}).get("search", [])[:4]:
                     t = (r.get("title") or "").strip()
                     if not t or "(disambiguation)" in t.lower() or t in seen_titles:
                         continue
                     seen_titles.add(t)
                     snip = re.sub(r"<[^>]+>", "", r.get("snippet", "")).strip()
                     titles_found.append({"title": t, "snippet": snip})
-                    if len(titles_found) >= 3:
+                    added_for_term += 1
+                    if added_for_term >= 2:
                         break
-                if len(titles_found) >= 3:
-                    break
 
             if titles_found:
-                joined_titles = urllib.parse.quote("|".join(item["title"] for item in titles_found[:2]))
+                joined_titles = urllib.parse.quote("|".join(item["title"] for item in titles_found[:4]))
                 ext_url = (
                     f"https://en.wikipedia.org/w/api.php?action=query&prop=extracts"
-                    f"&exintro=1&explaintext=1&titles={joined_titles}&format=json"
+                    f"&exintro=1&explaintext=1&exlimit=max&titles={joined_titles}&format=json"
                 )
                 ext_map: Dict[str, str] = {}
                 try:
@@ -401,10 +435,10 @@ async def search_wikipedia_evidence(claim_text: str) -> List[EvidenceItem]:
                 except Exception:
                     pass
 
-                for item in titles_found[:2]:
+                for item in titles_found[:4]:
                     title = item["title"]
                     extract = ext_map.get(title, "")
-                    text = extract[:800] if len(extract) >= 40 else (f"{title}: {item['snippet']}..." if len(item["snippet"]) > 40 else "")
+                    text = extract[:900] if len(extract) >= 40 else (f"{title}: {item['snippet']}..." if len(item["snippet"]) > 40 else "")
                     if text:
                         wiki_url = f"https://en.wikipedia.org/wiki/{urllib.parse.quote(title.replace(' ', '_'))}"
                         evidence_items.append(EvidenceItem(
@@ -419,6 +453,8 @@ async def search_wikipedia_evidence(claim_text: str) -> List[EvidenceItem]:
     except Exception as e:
         logger.debug(f"Wikipedia search notice: {e}")
 
+    if evidence_items:
+        _WIKI_CACHE[cache_key] = [EvidenceItem(**e.model_dump()) for e in evidence_items]
     return evidence_items
 
 

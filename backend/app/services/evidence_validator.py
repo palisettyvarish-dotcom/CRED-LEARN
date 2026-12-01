@@ -182,6 +182,29 @@ _SINGULAR_ROLE_RE = re.compile(
 )
 
 
+_SUPERLATIVE_CLAIM_RE = re.compile(
+    r"\bthe\s+(?:largest|biggest|highest|tallest|longest|deepest|oldest|fastest|richest|most\s+\w+)\b",
+    re.IGNORECASE,
+)
+_SUPERLATIVE_EXCEPTION_RE = re.compile(
+    r"(?:"
+    r"\b(?:after|second\s+only\s+to|behind|next\s+to|besides|aside\s+from|except\s+for|other\s+than)\s+[^,\.]{2,50},\s*[^\.]{0,60}\b(?:is|was)\s+the\s+(?:largest|biggest|highest|tallest|longest|deepest|oldest|fastest|richest|most\s+\w+)\b"
+    r"|\b(?:is|was)\s+the\s+(?:largest|biggest|highest|tallest|longest|deepest|oldest|fastest|richest|most\s+\w+)\b[^\.]{0,50}\b(?:after|behind|next\s+to|second\s+to)\s+[^\.]{2,40}"
+    r")",
+    re.IGNORECASE,
+)
+
+
+def detect_superlative_exception(claim: str, evidence: str) -> bool:
+    """
+    Detect qualified ranking statements like 'After the Pacific Ocean, the Atlantic Ocean
+    is the largest ocean on Earth' that refute an unqualified superlative claim.
+    """
+    if not _SUPERLATIVE_CLAIM_RE.search(claim):
+        return False
+    return bool(_SUPERLATIVE_EXCEPTION_RE.search(evidence))
+
+
 def detect_competing_entity_conflict(claim: str, evidence: str) -> bool:
     """
     Detect structural singular-role conflicts, e.g.:
@@ -209,6 +232,22 @@ _BORN_YEAR_CLAIM_RE = re.compile(r"\bwas\s+born\s+(?:in|on)\b.*?\b(1[0-9]{3}|20[
 _DIED_YEAR_CLAIM_RE = re.compile(r"\bdied\s+(?:in|on)\b.*?\b(1[0-9]{3}|20[0-9]{2})\b", re.IGNORECASE)
 
 
+def _is_different_biographical_subject(claim: str, evidence: str) -> bool:
+    """Detect when a biographical snippet is about a namesake/relative (e.g. 'Hans Albert Einstein' vs 'Albert Einstein')."""
+    m = re.match(r"^\s*([a-z][a-z\.\-\']+(?:\s+[a-z][a-z\.\-\']+){1,3})\s+(?:was|is)\s+(?:born|died)\b", claim, re.IGNORECASE)
+    if not m:
+        return False
+    subj = m.group(1).strip().lower()
+    ev_head = evidence[:80].lower()
+    if subj in ev_head:
+        idx = ev_head.find(subj)
+        if idx > 0 and ev_head[idx - 1].isspace():
+            preceding = ev_head[:idx].strip().split()[-1] if ev_head[:idx].strip() else ""
+            if preceding and preceding not in ("of", "physicist", "scientist", "author", "poet", "king", "queen", "president", "the", "about"):
+                return True
+    return False
+
+
 def check_biographical_lifespan(claim: str, evidence: str) -> Tuple[bool, bool]:
     """
     Check standard encyclopedic lifespan notation '(1879–1955)' against
@@ -226,7 +265,18 @@ def check_biographical_lifespan(claim: str, evidence: str) -> Tuple[bool, bool]:
         target = born_m.group(1)
         if any(b == target for b, _ in lifespans):
             return True, False
-        # Only contradict if the primary/first lifespan clearly belongs to the subject and differs
+        # Only contradict if the evidence's opening sentence is directly about the exact named person
+        ev_head = evidence[:120].lower()
+        subj_prefix = claim.split(" was born")[0].strip().lower()
+        if not subj_prefix or subj_prefix not in ev_head:
+            return False, False
+        if any(w in ev_head for w in ("family", "relatives", "son of", "daughter of", "brother of", "sister of")):
+            return False, False
+        idx = ev_head.find(subj_prefix)
+        if idx > 0 and ev_head[idx - 1].isspace():
+            preceding_word = ev_head[:idx].strip().split()[-1] if ev_head[:idx].strip() else ""
+            if preceding_word and preceding_word not in ("of", "physicist", "scientist", "author", "poet", "king", "queen", "president", "the"):
+                return False, False
         return False, True
     if died_m:
         target = died_m.group(1)
@@ -235,6 +285,24 @@ def check_biographical_lifespan(claim: str, evidence: str) -> Tuple[bool, bool]:
         if any(d and d.isdigit() for _, d in lifespans):
             return False, True
     return False, False
+
+
+_COMMON_SENTENCE_STARTERS = {
+    "the", "a", "an", "in", "on", "at", "by", "for", "with", "according",
+    "international", "scientists", "researchers", "astronomers", "experts",
+    "one", "some", "many", "most", "all", "this", "that", "these", "those",
+    "however", "meanwhile", "additionally", "furthermore", "world",
+}
+
+
+def extract_named_entities(text: str) -> Set[str]:
+    """Extract capitalized proper nouns / acronyms (excluding common sentence starters)."""
+    entities: Set[str] = set()
+    for tok in re.findall(r"\b[A-Z][A-Za-z0-9\-]{1,}\b", text or ""):
+        low = tok.lower()
+        if low not in _STOPWORDS and low not in _COMMON_SENTENCE_STARTERS:
+            entities.add(low)
+    return entities
 
 
 def check_proposition_alignment(claim: str, evidence: str) -> Dict[str, object]:
@@ -279,14 +347,37 @@ def check_proposition_alignment(claim: str, evidence: str) -> Dict[str, object]:
             "overlap_ratio": 0.0,
         }
 
-    # Require minimal coverage for multi-word claims to avoid single-word topic false positives/contradictions
-    if len(c_tokens) >= 5 and len(shared) < 2 and overlap_ratio < 0.25:
+    # Require minimal coverage for multi-word claims to avoid single-word / homonym false positives & contradictions
+    if len(c_tokens) >= 4 and (len(shared) < 2 or overlap_ratio < 0.25):
         return {
             "is_relevant": True,
             "allow_supported": False,
             "allow_contradicted": False,
             "competing_entity_conflict": competing_conflict,
             "mismatch_reason": "weak_entity_coverage",
+            "overlap_ratio": round(overlap_ratio, 3),
+        }
+
+    if _is_different_biographical_subject(claim, evidence):
+        return {
+            "is_relevant": True,
+            "allow_supported": False,
+            "allow_contradicted": False,
+            "competing_entity_conflict": False,
+            "mismatch_reason": "different_biographical_subject",
+            "overlap_ratio": round(overlap_ratio, 3),
+        }
+
+    # Named-entity / acronym guard: if the claim names >= 2 specific entities (e.g. NASA, ESA, WASP-96b)
+    # and NONE of them appear in the evidence, the passage is off-target and cannot support or contradict.
+    c_entities = extract_named_entities(claim)
+    if len(c_entities) >= 2 and not (c_entities & e_tokens):
+        return {
+            "is_relevant": True,
+            "allow_supported": False,
+            "allow_contradicted": False,
+            "competing_entity_conflict": False,
+            "mismatch_reason": "entity_mismatch",
             "overlap_ratio": round(overlap_ratio, 3),
         }
 
@@ -399,14 +490,28 @@ def check_proposition_alignment(claim: str, evidence: str) -> Dict[str, object]:
 
     bio_satisfied, bio_contradicted = check_biographical_lifespan(claim, evidence)
 
+    # Subject presence guard for contradictions: if the claim's named subject is absent
+    # from the evidence and no competing-entity conflict was detected, do not mark as CONTRADICTS.
+    subj_absent_no_conflict = False
+    subj_m = re.match(r"^\s*([a-z][a-z0-9\-]{2,})\s+(?:is|was|are|were|has|have|had)\b", claim.lower())
+    if subj_m and subj_m.group(1) not in _STOPWORDS and subj_m.group(1) not in ("the", "this", "that"):
+        if subj_m.group(1) not in e_tokens and not competing_conflict:
+            subj_absent_no_conflict = True
+
+    superlative_exception = detect_superlative_exception(claim, evidence)
+
     return {
         "is_relevant": True,
-        "allow_supported": not competing_conflict and not numerical_contradicted and not bio_contradicted,
-        "allow_contradicted": True,
-        "competing_entity_conflict": competing_conflict,
+        "allow_supported": not competing_conflict and not numerical_contradicted and not bio_contradicted and not superlative_exception,
+        "allow_contradicted": not subj_absent_no_conflict,
+        "competing_entity_conflict": competing_conflict or superlative_exception,
         "numerical_satisfied": numerical_satisfied or bio_satisfied,
         "numerical_contradicted": numerical_contradicted or bio_contradicted,
-        "mismatch_reason": "competing_entity_conflict" if competing_conflict else None,
+        "mismatch_reason": (
+            "superlative_exception_conflict" if superlative_exception
+            else "competing_entity_conflict" if competing_conflict
+            else None
+        ),
         "overlap_ratio": round(overlap_ratio, 3),
     }
 

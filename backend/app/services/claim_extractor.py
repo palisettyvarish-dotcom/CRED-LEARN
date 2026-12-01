@@ -199,6 +199,8 @@ def _strip_bylines_and_boilerplate(text: str) -> str:
         '',
         joined,
     )
+    # Strip Wikipedia/academic inline citation markers like [1], [12], [citation needed]
+    joined = re.sub(r'\[\s*(?:\d+|citation needed|note \d+)\s*\]', '', joined, flags=re.IGNORECASE)
     return re.sub(r'\s+', ' ', joined).strip()
 
 
@@ -310,10 +312,19 @@ def extract_claims_heuristic(content: str, title: str = "") -> List[str]:
     prioritized: List[str] = []
     secondary: List[str] = []
 
+    cleaned_title = re.sub(r'\s*[-–—|]\s*Wikipedia$', '', (title or '').strip(), flags=re.IGNORECASE).strip()
+
     for s in raw_sentences:
         s_clean = _INLINE_BYLINE_PREFIX_RE.sub('', s).strip()
         if not s_clean or _BYLINE_SEGMENT_RE.match(s_clean):
             continue
+        if cleaned_title and len(cleaned_title.split()) <= 5:
+            s_clean = re.sub(
+                r'^(?:The war|This war|The conflict|This conflict|The event|It)\b',
+                cleaned_title,
+                s_clean,
+                count=1,
+            )
 
         for atomic in _split_compound_into_atomic(s_clean):
             if not _is_valid_factual_claim(atomic):

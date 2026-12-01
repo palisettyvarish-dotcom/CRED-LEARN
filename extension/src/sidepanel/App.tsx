@@ -140,9 +140,17 @@ export const App: React.FC = () => {
       console.warn('Context menu selection check error:', e);
     }
 
-    // 4. Try to extract current active tab content
+    // 4. Try to extract current active tab content (skip search engine SERPs unless text is selected)
     let extracted = await extractActiveTab();
-    if (extracted && extracted.content && extracted.content.length > 80 && extracted.url.startsWith('http')) {
+    const isSerp = (u: string) =>
+      /(?:google\.[^/]+\/search|bing\.com\/search|duckduckgo\.com\/|search\.yahoo\.com)/i.test(u);
+    if (
+      extracted &&
+      extracted.content &&
+      extracted.content.length > 80 &&
+      extracted.url.startsWith('http') &&
+      (!isSerp(extracted.url) || !!extracted.selectedText)
+    ) {
       try {
         await handleAnalyzeContent({
           url: extracted.url,
@@ -276,6 +284,16 @@ export const App: React.FC = () => {
     setSelectedDemoId(undefined);
 
     const extracted = await extractActiveTab();
+    const isSerp = (u: string) =>
+      /(?:google\.[^/]+\/search|bing\.com\/search|duckduckgo\.com\/|search\.yahoo\.com)/i.test(u);
+    if (extracted && isSerp(extracted.url || '') && !extracted.selectedText) {
+      setErrorMsg(
+        'This looks like a search results page. Open an article or use "Verify Text" below to check a specific claim.'
+      );
+      setShowTextAnalyzer(true);
+      setIsLoading(false);
+      return;
+    }
     if (!extracted || (!extracted.content && !extracted.title)) {
       setErrorMsg(
         'Could not extract text from the active tab. If you are on an internal browser page (like chrome:// or new tab), please open an article on the web (e.g., bbc.com, cnn.com) or use "Verify Text" below.'

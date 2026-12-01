@@ -63,17 +63,32 @@ def _classify_live_evidence_with_nli(claim_str: str, evidence_list: List[Evidenc
             verdict = res.get("verdict")
             conf = res.get("confidence", 0.0)
             reason = res.get("reason", "")
-            if reason in ("no_topical_overlap", "sports_format_mismatch", "weak_entity_coverage"):
+            if reason in ("no_topical_overlap", "sports_format_mismatch", "different_biographical_subject"):
                 ev.stance = "NEUTRAL"
             elif verdict == "SUPPORTED" and conf >= 0.62:
                 ev.stance = "SUPPORTS"
-            elif verdict == "REFUTED" and conf >= 0.62:
+            elif verdict == "REFUTED" and (
+                conf >= 0.88 or reason in ("competing_entity_conflict", "numerical_constraint_contradicted")
+            ):
                 ev.stance = "CONTRADICTS"
             else:
                 ev.stance = "CONTEXT"
         except Exception as exc:
             logger.debug(f"NLI live classification skipped: {exc}")
             break
+
+    # Multi-passage corroboration: if no single passage entailed the claim,
+    # test the top 2 contextual passages combined (handles multi-clause historical/event claims).
+    if not any(e.stance == "SUPPORTS" for e in evidence_list):
+        ctx_items = [e for e in live_context if e.stance == "CONTEXT"]
+        if len(ctx_items) >= 2:
+            combined_snippet = f"{ctx_items[0].snippet} {ctx_items[1].snippet}"[:1400]
+            try:
+                res = nli_verify(claim_str, combined_snippet, threshold=0.62)
+                if res.get("verdict") == "SUPPORTED" and res.get("confidence", 0.0) >= 0.62:
+                    ctx_items[0].stance = "SUPPORTS"
+            except Exception:
+                pass
 
 async def analyze_article(
     url: str,
@@ -97,6 +112,9 @@ async def analyze_article(
             break
 
     # 2. Primary Verification Engine (Input Understanding -> Retrieval -> DeBERTa NLI)
+    logger.info(
+        f"[Pipeline] Stage A Article Extraction | url={url} | title={title[:60]!r} | content_chars={len(content or '')}"
+    )
     context_conditions: List[str] = []
     if selected_text and len(selected_text.strip()) > 0:
         input_res = analyze_user_input(selected_text, is_full_article=False)
@@ -150,6 +168,10 @@ async def analyze_article(
         context_conditions = input_res.requires_context_conditions
     else:
         extracted_claim_strings = extract_claims_heuristic(content, title)
+
+    logger.info(
+        f"[Pipeline] Stage B Claim Extraction | count={len(extracted_claim_strings)} | ids={[f'c{i}' for i in range(1, len(extracted_claim_strings)+1)]}"
+    )
 
     analyzed_claims: List[ClaimAnalysis] = []
     has_contradicted = False
@@ -316,7 +338,9 @@ async def analyze_article(
     )
 
     # Overall Evidence Assessment (Categorical, NO deceptive single truth score!)
-    if has_contradicted:
+    supported_count = sum(1 for c in analyzed_claims if c.classification == "Supported by evidence")
+    contradicted_count = sum(1 for c in analyzed_claims if c.classification == "Contradicted by evidence")
+    if has_contradicted and (contradicted_count > supported_count or supported_count == 0):
         overall_assessment = "Significant Misinformation Detected"
         assessment_summary = (
             "Independent primary sources and fact-checking registries directly contradict core assertions in this piece. "
@@ -326,14 +350,14 @@ async def analyze_article(
         warning_reason = (
             "Potentially misleading or contradicted claims were identified. Review the detailed claim breakdown below before relying on this information."
         )
-    elif headline_obj.is_misleading or has_misleading_context:
+    elif has_contradicted or headline_obj.is_misleading or has_misleading_context:
         overall_assessment = "Partially Supported with Context Needed"
         assessment_summary = (
-            "The content or headline contains elements of truth but lacks crucial qualifying context or exaggerates the findings."
+            "The content or headline contains elements of truth but includes disputed assertions, lacks crucial qualifying context, or exaggerates the findings."
         )
         has_warning = True
         warning_reason = (
-            "Important context is missing between the headline and the body findings. Some statements leave out critical qualifiers."
+            "Some claims are disputed or missing important qualifying context. Review the detailed claim breakdown below."
         )
     elif has_supported and not has_contradicted:
         overall_assessment = "Strong Evidence Support"

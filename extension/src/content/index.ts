@@ -80,25 +80,34 @@ function extractMetadata(): {
     null
   );
 
-  // Extract Content
+  // Extract Content (prefer article/MediaWiki parser output over generic main chrome)
   let container: Element | null =
+    document.querySelector('#mw-content-text .mw-parser-output') ||
     document.querySelector('article') ||
-    document.querySelector('main') ||
     document.querySelector('[role="main"]') ||
+    document.querySelector('main') ||
     document.querySelector('.article-body, .article-content, .story-body, .post-content');
 
   let textNodes: string[] = [];
 
   if (container) {
     const clone = container.cloneNode(true) as HTMLElement;
-    // Strip non-content tags
-    const toRemove = clone.querySelectorAll('script, style, nav, aside, footer, header, noscript, svg, form, .ad, .ads, .social-share');
+    // Strip non-content tags, Wikipedia infoboxes/TOCs/hatnotes/citations, and ads
+    const toRemove = clone.querySelectorAll(
+      'script, style, nav, aside, footer, header, noscript, svg, form, ' +
+      '.ad, .ads, .social-share, .infobox, .navbox, .vertical-navbox, .sidebar, ' +
+      '#toc, .toc, .vector-toc, .hatnote, .mw-editsection, .reflist, .references, ' +
+      '.shortdescription, sup.reference, .ambox, .mbox-small, table'
+    );
     toRemove.forEach((el) => el.remove());
 
-    const ps = clone.querySelectorAll('p, h2, h3, blockquote, li');
+    const ps = clone.querySelectorAll('p, blockquote');
     ps.forEach((node) => {
-      const text = (node.textContent || '').trim();
-      if (text.length > 25) {
+      const text = (node.textContent || '')
+        .replace(/\[\d+\]|\[citation needed\]|\[note \d+\]/gi, '')
+        .replace(/\s+/g, ' ')
+        .trim();
+      if (text.length > 35) {
         textNodes.push(text);
       }
     });

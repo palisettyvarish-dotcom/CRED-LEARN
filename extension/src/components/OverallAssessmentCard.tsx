@@ -120,22 +120,22 @@ export const OverallAssessmentCard: React.FC<OverallAssessmentCardProps> = ({
         </div>
 
         {/* Legend */}
-        <div className="grid grid-cols-4 gap-1 mt-2 text-[10px] font-medium text-slate-700 dark:text-slate-300">
-          <div className="flex items-center space-x-1">
+        <div className="grid grid-cols-2 gap-x-3 gap-y-1.5 mt-2.5 text-[11px] font-medium text-slate-700 dark:text-slate-300">
+          <div className="flex items-center space-x-1.5">
             <span className="w-2 h-2 rounded-full bg-emerald-500 shrink-0" />
-            <span className="truncate">{supportedCount} Supported</span>
+            <span>{supportedCount} Supported</span>
           </div>
-          <div className="flex items-center space-x-1">
+          <div className="flex items-center space-x-1.5">
             <span className="w-2 h-2 rounded-full bg-rose-500 shrink-0" />
-            <span className="truncate">{contradictedCount} Contradicted</span>
+            <span>{contradictedCount} Contradicted</span>
           </div>
-          <div className="flex items-center space-x-1">
+          <div className="flex items-center space-x-1.5">
             <span className="w-2 h-2 rounded-full bg-amber-400 shrink-0" />
-            <span className="truncate">{contextCount} Context</span>
+            <span>{contextCount} Context</span>
           </div>
-          <div className="flex items-center space-x-1">
+          <div className="flex items-center space-x-1.5">
             <span className="w-2 h-2 rounded-full bg-slate-400 dark:bg-slate-500 shrink-0" />
-            <span className="truncate">{unverifiedCount} Unverified</span>
+            <span>{unverifiedCount} Unverified</span>
           </div>
         </div>
       </div>
