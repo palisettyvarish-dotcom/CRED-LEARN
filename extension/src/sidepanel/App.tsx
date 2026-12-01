@@ -7,7 +7,6 @@ import { ArticleHeader } from '../components/ArticleHeader';
 import { OverallAssessmentCard } from '../components/OverallAssessmentCard';
 import { SummaryCard } from '../components/SummaryCard';
 import { ClaimsSection } from '../components/ClaimsSection';
-import { SourceTransparencyCard } from '../components/SourceTransparencyCard';
 import { DemoSelector } from '../components/DemoSelector';
 import { SelectedTextAnalyzer } from '../components/SelectedTextAnalyzer';
 import { HistoryModal } from '../components/HistoryModal';
@@ -597,9 +596,6 @@ export const App: React.FC = () => {
 
                 {/* Claim-by-Claim Breakdown & Evidence Comparison */}
                 <ClaimsSection claims={report.claims} />
-
-                {/* Source Transparency Assessment */}
-                <SourceTransparencyCard transparency={report.source_transparency} />
               </div>
             );
           })()
